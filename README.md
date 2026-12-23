@@ -22,7 +22,7 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 4. Answer the interview questions before reading the answers. Do the exercises.
 5. Next day, reread only the cheat-sheet.
 
-## Progress: 9 / 228 written
+## Progress: 13 / 228 written
 
 ## Java Core for Backend
 
@@ -36,10 +36,10 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 | ✅ 006 | Interfaces, Abstract Classes and Composition | basic | [md](src/m01_java_core/L006_InterfacesAbstractClassesAndComposition.md) | [java](src/m01_java_core/L006_InterfacesAbstractClassesAndComposition.java) |
 | ✅ 007 | Records, Sealed Types and Pattern Matching | core | [md](src/m01_java_core/L007_RecordsSealedTypesAndPatternMatching.md) | [java](src/m01_java_core/L007_RecordsSealedTypesAndPatternMatching.java) |
 | ✅ 008 | Enums | basic | [md](src/m01_java_core/L008_Enums.md) | [java](src/m01_java_core/L008_Enums.java) |
-| 009 | Exceptions and Error Handling Design | core |  |  |
-| 010 | Generics, Wildcards and Type Erasure | core |  |  |
-| 011 | Collections: Choosing List, Set, Map and Queue | basic |  |  |
-| 012 | HashMap Internals | core |  |  |
+| ✅ 009 | Exceptions and Error Handling Design | core | [md](src/m01_java_core/L009_ExceptionsAndErrorHandlingDesign.md) | [java](src/m01_java_core/L009_ExceptionsAndErrorHandlingDesign.java) |
+| ✅ 010 | Generics, Wildcards and Type Erasure | core | [md](src/m01_java_core/L010_GenericsWildcardsAndTypeErasure.md) | [java](src/m01_java_core/L010_GenericsWildcardsAndTypeErasure.java) |
+| ✅ 011 | Collections: Choosing List, Set, Map and Queue | basic | [md](src/m01_java_core/L011_CollectionsChoosingListSetMapAndQueue.md) | [java](src/m01_java_core/L011_CollectionsChoosingListSetMapAndQueue.java) |
+| ✅ 012 | HashMap Internals | core | [md](src/m01_java_core/L012_HashMapInternals.md) | [java](src/m01_java_core/L012_HashMapInternals.java) |
 | 013 | Lambdas and Functional Interfaces | core |  |  |
 | 014 | Streams | core |  |  |
 | 015 | Optional | basic |  |  |
