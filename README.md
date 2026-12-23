@@ -22,7 +22,7 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 4. Answer the interview questions before reading the answers. Do the exercises.
 5. Next day, reread only the cheat-sheet.
 
-## Progress: 6 / 228 written
+## Progress: 9 / 228 written
 
 ## Java Core for Backend
 
@@ -33,9 +33,9 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 | ✅ 003 | equals and hashCode | basic | [md](src/m01_java_core/L003_EqualsAndHashCode.md) | [java](src/m01_java_core/L003_EqualsAndHashCode.java) |
 | ✅ 004 | Strings, Immutability and the String Pool | basic | [md](src/m01_java_core/L004_StringsImmutabilityAndTheStringPool.md) | [java](src/m01_java_core/L004_StringsImmutabilityAndTheStringPool.java) |
 | ✅ 005 | OOP: Encapsulation, Inheritance, Polymorphism, Abstraction | basic | [md](src/m01_java_core/L005_OOPEncapsulationInheritancePolymorphismAbstraction.md) | [java](src/m01_java_core/L005_OOPEncapsulationInheritancePolymorphismAbstraction.java) |
-| 006 | Interfaces, Abstract Classes and Composition | basic |  |  |
-| 007 | Records, Sealed Types and Pattern Matching | core |  |  |
-| 008 | Enums | basic |  |  |
+| ✅ 006 | Interfaces, Abstract Classes and Composition | basic | [md](src/m01_java_core/L006_InterfacesAbstractClassesAndComposition.md) | [java](src/m01_java_core/L006_InterfacesAbstractClassesAndComposition.java) |
+| ✅ 007 | Records, Sealed Types and Pattern Matching | core | [md](src/m01_java_core/L007_RecordsSealedTypesAndPatternMatching.md) | [java](src/m01_java_core/L007_RecordsSealedTypesAndPatternMatching.java) |
+| ✅ 008 | Enums | basic | [md](src/m01_java_core/L008_Enums.md) | [java](src/m01_java_core/L008_Enums.java) |
 | 009 | Exceptions and Error Handling Design | core |  |  |
 | 010 | Generics, Wildcards and Type Erasure | core |  |  |
 | 011 | Collections: Choosing List, Set, Map and Queue | basic |  |  |
