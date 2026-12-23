@@ -22,7 +22,7 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 4. Answer the interview questions before reading the answers. Do the exercises.
 5. Next day, reread only the cheat-sheet.
 
-## Progress: 20 / 228 written
+## Progress: 24 / 228 written
 
 ## Java Core for Backend
 
@@ -52,10 +52,10 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 
 | # | Lesson | Level | Notes | Code |
 |---|---|---|---|---|
-| 020 | Class Loading | advanced |  |  |
-| 021 | JVM Memory Areas | core |  |  |
-| 022 | Garbage Collection Basics | core |  |  |
-| 023 | Modern Collectors: G1 and ZGC | advanced |  |  |
+| ✅ 020 | Class Loading | advanced | [md](src/m02_jvm/L020_ClassLoading.md) | [java](src/m02_jvm/L020_ClassLoading.java) |
+| ✅ 021 | JVM Memory Areas | core | [md](src/m02_jvm/L021_JVMMemoryAreas.md) | [java](src/m02_jvm/L021_JVMMemoryAreas.java) |
+| ✅ 022 | Garbage Collection Basics | core | [md](src/m02_jvm/L022_GarbageCollectionBasics.md) | [java](src/m02_jvm/L022_GarbageCollectionBasics.java) |
+| ✅ 023 | Modern Collectors: G1 and ZGC | advanced | [md](src/m02_jvm/L023_ModernCollectorsG1AndZGC.md) | [java](src/m02_jvm/L023_ModernCollectorsG1AndZGC.java) |
 | 024 | Memory Leaks and Heap Dumps | advanced |  |  |
 | 025 | Thread Dumps and Profiling | advanced |  |  |
 | 026 | Benchmarking Without Fooling Yourself | advanced |  |  |
