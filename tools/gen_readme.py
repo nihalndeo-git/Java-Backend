@@ -55,6 +55,8 @@ def main():
 ./run.sh 3          # run lesson 3
 ./run.sh all        # run every lesson written so far
 ```
+System design has its own repo, SYSTEMDESIGNMASTER.
+
 Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is 21 or newer, otherwise a JDK in Docker.
 
 ## How to study one lesson (about 45 minutes)

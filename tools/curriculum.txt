@@ -201,23 +201,6 @@ Deployment Strategies | c
 Logs, Metrics and Traces | c
 SLOs, Alerting and Incidents | c
 
-@ m15_system_design | System Design | java
-A Method for Design Interviews | c
-Back-of-the-Envelope Estimation | c
-Design a URL Shortener | c
-Design a Rate Limiter | c
-Design a Notification System | c
-Design a News Feed | a
-Design a Chat System | a
-Design File Storage | a
-Design Video Streaming | a
-Design Ride Matching | a
-Design a Payment System | a
-Design Search Autocomplete | a
-Design a Job Scheduler | a
-Design a Web Crawler | a
-Design a Metrics Platform | a
-
 @ m16_python | Python for AI | python
 Python for Java Developers | b
 Data Structures and Comprehensions | b

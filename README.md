@@ -1,6 +1,6 @@
 # BACKENDMASTER: Java backend and AI, from basics to mastery
 
-**243 lessons**, to be read in order. Each has two files side by side:
+**228 lessons**, to be read in order. Each has two files side by side:
 
 - `L###_Name.md`: deep notes. The problem, the mental model, what happens under the hood, the journey from the naive way to the production way, dry runs, traps, interview questions with answers, a cheat-sheet and exercises.
 - `L###_Name.java` or `.py`: runnable code that *shows* the behaviour, including the naive version failing, and checks every claim it prints.
@@ -11,6 +11,8 @@
 ./run.sh 3          # run lesson 3
 ./run.sh all        # run every lesson written so far
 ```
+System design has its own repo, SYSTEMDESIGNMASTER.
+
 Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is 21 or newer, otherwise a JDK in Docker.
 
 ## How to study one lesson (about 45 minutes)
@@ -20,7 +22,7 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 4. Answer the interview questions before reading the answers. Do the exercises.
 5. Next day, reread only the cheat-sheet.
 
-## Progress: 4 / 243 written
+## Progress: 4 / 228 written
 
 ## Java Core for Backend
 
@@ -266,106 +268,86 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 | 173 | Logs, Metrics and Traces | core |  |  |
 | 174 | SLOs, Alerting and Incidents | core |  |  |
 
-## System Design
-
-| # | Lesson | Level | Notes | Code |
-|---|---|---|---|---|
-| 175 | A Method for Design Interviews | core |  |  |
-| 176 | Back-of-the-Envelope Estimation | core |  |  |
-| 177 | Design a URL Shortener | core |  |  |
-| 178 | Design a Rate Limiter | core |  |  |
-| 179 | Design a Notification System | core |  |  |
-| 180 | Design a News Feed | advanced |  |  |
-| 181 | Design a Chat System | advanced |  |  |
-| 182 | Design File Storage | advanced |  |  |
-| 183 | Design Video Streaming | advanced |  |  |
-| 184 | Design Ride Matching | advanced |  |  |
-| 185 | Design a Payment System | advanced |  |  |
-| 186 | Design Search Autocomplete | advanced |  |  |
-| 187 | Design a Job Scheduler | advanced |  |  |
-| 188 | Design a Web Crawler | advanced |  |  |
-| 189 | Design a Metrics Platform | advanced |  |  |
-
 ## Python for AI
 
 | # | Lesson | Level | Notes | Code |
 |---|---|---|---|---|
-| 190 | Python for Java Developers | basic |  |  |
-| 191 | Data Structures and Comprehensions | basic |  |  |
-| 192 | Functions, Decorators and Generators | core |  |  |
-| 193 | Classes, Dataclasses and Typing | basic |  |  |
-| 194 | asyncio | core |  |  |
-| 195 | NumPy and Vectorised Thinking | core |  |  |
-| 196 | pandas | core |  |  |
-| 197 | FastAPI and Pydantic | core |  |  |
+| 175 | Python for Java Developers | basic |  |  |
+| 176 | Data Structures and Comprehensions | basic |  |  |
+| 177 | Functions, Decorators and Generators | core |  |  |
+| 178 | Classes, Dataclasses and Typing | basic |  |  |
+| 179 | asyncio | core |  |  |
+| 180 | NumPy and Vectorised Thinking | core |  |  |
+| 181 | pandas | core |  |  |
+| 182 | FastAPI and Pydantic | core |  |  |
 
 ## Machine Learning Foundations
 
 | # | Lesson | Level | Notes | Code |
 |---|---|---|---|---|
-| 198 | What Learning From Data Means | basic |  |  |
-| 199 | Vectors, Matrices and Dot Products | basic |  |  |
-| 200 | Probability You Actually Need | core |  |  |
-| 201 | Linear Regression and Gradient Descent | core |  |  |
-| 202 | Logistic Regression and Classification | core |  |  |
-| 203 | Train, Validation, Test and Overfitting | core |  |  |
-| 204 | Precision, Recall and Other Metrics | core |  |  |
-| 205 | Decision Trees and Ensembles | core |  |  |
-| 206 | A Neural Network From Scratch | advanced |  |  |
-| 207 | Backpropagation | advanced |  |  |
-| 208 | Embeddings | core |  |  |
+| 183 | What Learning From Data Means | basic |  |  |
+| 184 | Vectors, Matrices and Dot Products | basic |  |  |
+| 185 | Probability You Actually Need | core |  |  |
+| 186 | Linear Regression and Gradient Descent | core |  |  |
+| 187 | Logistic Regression and Classification | core |  |  |
+| 188 | Train, Validation, Test and Overfitting | core |  |  |
+| 189 | Precision, Recall and Other Metrics | core |  |  |
+| 190 | Decision Trees and Ensembles | core |  |  |
+| 191 | A Neural Network From Scratch | advanced |  |  |
+| 192 | Backpropagation | advanced |  |  |
+| 193 | Embeddings | core |  |  |
 
 ## How LLMs Work
 
 | # | Lesson | Level | Notes | Code |
 |---|---|---|---|---|
-| ✅ 209 | Next-Word Prediction, Temperature and Sampling | basic | [md](src/m18_llm/L209_NextWordPredictionTemperatureAndSampling.md) | [py](src/m18_llm/L209_NextWordPredictionTemperatureAndSampling.py) |
-| 210 | Tokens and Tokenisers | basic |  |  |
-| 211 | From N-grams to Neural Language Models | core |  |  |
-| 212 | Attention | advanced |  |  |
-| 213 | The Transformer Block | advanced |  |  |
-| 214 | Positions and Context Windows | core |  |  |
-| 215 | How Models Are Trained: Pretraining to Preference Tuning | core |  |  |
-| 216 | Fine-Tuning and LoRA | advanced |  |  |
-| 217 | Inference: KV Cache, Batching and Quantisation | advanced |  |  |
-| 218 | Hallucination and Its Limits | core |  |  |
+| ✅ 194 | Next-Word Prediction, Temperature and Sampling | basic | [md](src/m18_llm/L194_NextWordPredictionTemperatureAndSampling.md) | [py](src/m18_llm/L194_NextWordPredictionTemperatureAndSampling.py) |
+| 195 | Tokens and Tokenisers | basic |  |  |
+| 196 | From N-grams to Neural Language Models | core |  |  |
+| 197 | Attention | advanced |  |  |
+| 198 | The Transformer Block | advanced |  |  |
+| 199 | Positions and Context Windows | core |  |  |
+| 200 | How Models Are Trained: Pretraining to Preference Tuning | core |  |  |
+| 201 | Fine-Tuning and LoRA | advanced |  |  |
+| 202 | Inference: KV Cache, Batching and Quantisation | advanced |  |  |
+| 203 | Hallucination and Its Limits | core |  |  |
 
 ## Building With LLMs
 
 | # | Lesson | Level | Notes | Code |
 |---|---|---|---|---|
-| 219 | Calling a Model API | basic |  |  |
-| 220 | Prompt Engineering | core |  |  |
-| 221 | Structured Output | core |  |  |
-| 222 | Streaming | core |  |  |
-| 223 | Tool Use | core |  |  |
-| 224 | Conversation State and Context Management | advanced |  |  |
-| 225 | Prompt Caching, Cost and Latency | core |  |  |
-| 226 | Errors, Retries and Rate Limits | core |  |  |
-| 227 | Prompt Injection and Safety | advanced |  |  |
+| 204 | Calling a Model API | basic |  |  |
+| 205 | Prompt Engineering | core |  |  |
+| 206 | Structured Output | core |  |  |
+| 207 | Streaming | core |  |  |
+| 208 | Tool Use | core |  |  |
+| 209 | Conversation State and Context Management | advanced |  |  |
+| 210 | Prompt Caching, Cost and Latency | core |  |  |
+| 211 | Errors, Retries and Rate Limits | core |  |  |
+| 212 | Prompt Injection and Safety | advanced |  |  |
 
 ## Retrieval and Agents
 
 | # | Lesson | Level | Notes | Code |
 |---|---|---|---|---|
-| 228 | Vector Search | core |  |  |
-| 229 | Approximate Nearest Neighbours: HNSW and IVF | advanced |  |  |
-| 230 | Chunking | core |  |  |
-| 231 | Retrieval Augmented Generation End to End | core |  |  |
-| 232 | Hybrid Search and Reranking | advanced |  |  |
-| 233 | Evaluating Retrieval | core |  |  |
-| 234 | The Agent Loop | core |  |  |
-| 235 | Designing Tools for Agents | core |  |  |
-| 236 | Model Context Protocol | core |  |  |
-| 237 | Memory and Multi-Agent Patterns | advanced |  |  |
+| 213 | Vector Search | core |  |  |
+| 214 | Approximate Nearest Neighbours: HNSW and IVF | advanced |  |  |
+| 215 | Chunking | core |  |  |
+| 216 | Retrieval Augmented Generation End to End | core |  |  |
+| 217 | Hybrid Search and Reranking | advanced |  |  |
+| 218 | Evaluating Retrieval | core |  |  |
+| 219 | The Agent Loop | core |  |  |
+| 220 | Designing Tools for Agents | core |  |  |
+| 221 | Model Context Protocol | core |  |  |
+| 222 | Memory and Multi-Agent Patterns | advanced |  |  |
 
 ## Evals and AI in Production
 
 | # | Lesson | Level | Notes | Code |
 |---|---|---|---|---|
-| 238 | Evals: Measuring LLM Systems | core |  |  |
-| 239 | LLM as a Judge | advanced |  |  |
-| 240 | Guardrails | core |  |  |
-| 241 | Monitoring AI Systems | core |  |  |
-| 242 | Serving AI Behind a Java Backend | core |  |  |
-| 243 | AI System Design: A Support Assistant | advanced |  |  |
+| 223 | Evals: Measuring LLM Systems | core |  |  |
+| 224 | LLM as a Judge | advanced |  |  |
+| 225 | Guardrails | core |  |  |
+| 226 | Monitoring AI Systems | core |  |  |
+| 227 | Serving AI Behind a Java Backend | core |  |  |
+| 228 | AI System Design: A Support Assistant | advanced |  |  |

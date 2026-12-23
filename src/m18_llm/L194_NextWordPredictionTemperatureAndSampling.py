@@ -1,4 +1,4 @@
-"""L209: how a language model picks the next word. Run: ./run.sh 209
+"""L194: how a language model picks the next word. Run: ./run.sh 194
 
 Standard library only. The "model" here is tiny and made up; the selection maths is the real thing.
 """

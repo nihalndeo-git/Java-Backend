@@ -1,11 +1,11 @@
-# L209 · Next-Word Prediction, Temperature and Sampling
+# L194 · Next-Word Prediction, Temperature and Sampling
 
 | | |
 |---|---|
 | **Module** | How LLMs Work |
 | **Level** | basic |
 | **Asked in interviews** | often, for any role that touches AI |
-| **Code** | [`L209_NextWordPredictionTemperatureAndSampling.py`](./L209_NextWordPredictionTemperatureAndSampling.py) · `./run.sh 209` |
+| **Code** | [`L194_NextWordPredictionTemperatureAndSampling.py`](./L194_NextWordPredictionTemperatureAndSampling.py) · `./run.sh 194` |
 
 *You can read this one out of order. It needs no earlier AI lesson.*
 
@@ -97,7 +97,7 @@ exp(z_i - m) / Σ exp(z_j - m) = [exp(z_i)·exp(-m)] / [exp(-m)·Σ exp(z_j)] = 
 
 ## 5. Watch it happen
 
-Run `./run.sh 209`. Predict first:
+Run `./run.sh 194`. Predict first:
 
 1. At T = 2, is "banana" more or less likely than at T = 1?
 2. Does temperature ever make "server" the top word?
