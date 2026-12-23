@@ -22,7 +22,7 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 4. Answer the interview questions before reading the answers. Do the exercises.
 5. Next day, reread only the cheat-sheet.
 
-## Progress: 44 / 228 written
+## Progress: 50 / 228 written
 
 ## Java Core for Backend
 
@@ -86,12 +86,12 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 
 | # | Lesson | Level | Notes | Code |
 |---|---|---|---|---|
-| 044 | SOLID | core |  |  |
-| 045 | Dependency Injection From Scratch | core |  |  |
-| 046 | Singleton | core |  |  |
-| 047 | Factory and Abstract Factory | core |  |  |
-| 048 | Builder | basic |  |  |
-| 049 | Strategy | basic |  |  |
+| ✅ 044 | SOLID | core | [md](src/m04_design/L044_SOLID.md) | [java](src/m04_design/L044_SOLID.java) |
+| ✅ 045 | Dependency Injection From Scratch | core | [md](src/m04_design/L045_DependencyInjectionFromScratch.md) | [java](src/m04_design/L045_DependencyInjectionFromScratch.java) |
+| ✅ 046 | Singleton | core | [md](src/m04_design/L046_Singleton.md) | [java](src/m04_design/L046_Singleton.java) |
+| ✅ 047 | Factory and Abstract Factory | core | [md](src/m04_design/L047_FactoryAndAbstractFactory.md) | [java](src/m04_design/L047_FactoryAndAbstractFactory.java) |
+| ✅ 048 | Builder | basic | [md](src/m04_design/L048_Builder.md) | [java](src/m04_design/L048_Builder.java) |
+| ✅ 049 | Strategy | basic | [md](src/m04_design/L049_Strategy.md) | [java](src/m04_design/L049_Strategy.java) |
 | 050 | Observer | core |  |  |
 | 051 | Decorator | core |  |  |
 | 052 | Adapter and Facade | basic |  |  |
