@@ -22,7 +22,7 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 4. Answer the interview questions before reading the answers. Do the exercises.
 5. Next day, reread only the cheat-sheet.
 
-## Progress: 36 / 228 written
+## Progress: 44 / 228 written
 
 ## Java Core for Backend
 
@@ -73,14 +73,14 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 | ✅ 033 | wait, notify and Conditions | core | [md](src/m03_concurrency/L033_WaitNotifyAndConditions.md) | [java](src/m03_concurrency/L033_WaitNotifyAndConditions.java) |
 | ✅ 034 | Producer and Consumer with BlockingQueue | core | [md](src/m03_concurrency/L034_ProducerAndConsumerWithBlockingQueue.md) | [java](src/m03_concurrency/L034_ProducerAndConsumerWithBlockingQueue.java) |
 | ✅ 035 | Thread Pools and ExecutorService | core | [md](src/m03_concurrency/L035_ThreadPoolsAndExecutorService.md) | [java](src/m03_concurrency/L035_ThreadPoolsAndExecutorService.java) |
-| 036 | Sizing Thread Pools | advanced |  |  |
-| 037 | CompletableFuture | core |  |  |
-| 038 | Concurrent Collections and ConcurrentHashMap | advanced |  |  |
-| 039 | Semaphores, Latches and Barriers | core |  |  |
-| 040 | Deadlock, Livelock and Starvation | core |  |  |
-| 041 | ThreadLocal | advanced |  |  |
-| 042 | Virtual Threads | advanced |  |  |
-| 043 | Structured Concurrency and Cancellation | advanced |  |  |
+| ✅ 036 | Sizing Thread Pools | advanced | [md](src/m03_concurrency/L036_SizingThreadPools.md) | [java](src/m03_concurrency/L036_SizingThreadPools.java) |
+| ✅ 037 | CompletableFuture | core | [md](src/m03_concurrency/L037_CompletableFuture.md) | [java](src/m03_concurrency/L037_CompletableFuture.java) |
+| ✅ 038 | Concurrent Collections and ConcurrentHashMap | advanced | [md](src/m03_concurrency/L038_ConcurrentCollectionsAndConcurrentHashMap.md) | [java](src/m03_concurrency/L038_ConcurrentCollectionsAndConcurrentHashMap.java) |
+| ✅ 039 | Semaphores, Latches and Barriers | core | [md](src/m03_concurrency/L039_SemaphoresLatchesAndBarriers.md) | [java](src/m03_concurrency/L039_SemaphoresLatchesAndBarriers.java) |
+| ✅ 040 | Deadlock, Livelock and Starvation | core | [md](src/m03_concurrency/L040_DeadlockLivelockAndStarvation.md) | [java](src/m03_concurrency/L040_DeadlockLivelockAndStarvation.java) |
+| ✅ 041 | ThreadLocal | advanced | [md](src/m03_concurrency/L041_ThreadLocal.md) | [java](src/m03_concurrency/L041_ThreadLocal.java) |
+| ✅ 042 | Virtual Threads | advanced | [md](src/m03_concurrency/L042_VirtualThreads.md) | [java](src/m03_concurrency/L042_VirtualThreads.java) |
+| ✅ 043 | Structured Concurrency and Cancellation | advanced | [md](src/m03_concurrency/L043_StructuredConcurrencyAndCancellation.md) | [java](src/m03_concurrency/L043_StructuredConcurrencyAndCancellation.java) |
 
 ## Design Principles and Patterns
 
