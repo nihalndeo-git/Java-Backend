@@ -22,7 +22,7 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 4. Answer the interview questions before reading the answers. Do the exercises.
 5. Next day, reread only the cheat-sheet.
 
-## Progress: 50 / 228 written
+## Progress: 56 / 228 written
 
 ## Java Core for Backend
 
@@ -92,12 +92,12 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 | ✅ 047 | Factory and Abstract Factory | core | [md](src/m04_design/L047_FactoryAndAbstractFactory.md) | [java](src/m04_design/L047_FactoryAndAbstractFactory.java) |
 | ✅ 048 | Builder | basic | [md](src/m04_design/L048_Builder.md) | [java](src/m04_design/L048_Builder.java) |
 | ✅ 049 | Strategy | basic | [md](src/m04_design/L049_Strategy.md) | [java](src/m04_design/L049_Strategy.java) |
-| 050 | Observer | core |  |  |
-| 051 | Decorator | core |  |  |
-| 052 | Adapter and Facade | basic |  |  |
-| 053 | Proxy | core |  |  |
-| 054 | Template Method and Chain of Responsibility | core |  |  |
-| 055 | State Machines | core |  |  |
+| ✅ 050 | Observer | core | [md](src/m04_design/L050_Observer.md) | [java](src/m04_design/L050_Observer.java) |
+| ✅ 051 | Decorator | core | [md](src/m04_design/L051_Decorator.md) | [java](src/m04_design/L051_Decorator.java) |
+| ✅ 052 | Adapter and Facade | basic | [md](src/m04_design/L052_AdapterAndFacade.md) | [java](src/m04_design/L052_AdapterAndFacade.java) |
+| ✅ 053 | Proxy | core | [md](src/m04_design/L053_Proxy.md) | [java](src/m04_design/L053_Proxy.java) |
+| ✅ 054 | Template Method and Chain of Responsibility | core | [md](src/m04_design/L054_TemplateMethodAndChainOfResponsibility.md) | [java](src/m04_design/L054_TemplateMethodAndChainOfResponsibility.java) |
+| ✅ 055 | State Machines | core | [md](src/m04_design/L055_StateMachines.md) | [java](src/m04_design/L055_StateMachines.java) |
 | 056 | LLD: LRU Cache | core |  |  |
 | 057 | LLD: Parking Lot | core |  |  |
 | 058 | LLD: Rate Limiter | core |  |  |
