@@ -22,7 +22,7 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 4. Answer the interview questions before reading the answers. Do the exercises.
 5. Next day, reread only the cheat-sheet.
 
-## Progress: 31 / 228 written
+## Progress: 36 / 228 written
 
 ## Java Core for Backend
 
@@ -68,11 +68,11 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 | ✅ 028 | Race Conditions | core | [md](src/m03_concurrency/L028_RaceConditions.md) | [java](src/m03_concurrency/L028_RaceConditions.java) |
 | ✅ 029 | synchronized and Monitors | core | [md](src/m03_concurrency/L029_SynchronizedAndMonitors.md) | [java](src/m03_concurrency/L029_SynchronizedAndMonitors.java) |
 | ✅ 030 | volatile and the Java Memory Model | advanced | [md](src/m03_concurrency/L030_VolatileAndTheJavaMemoryModel.md) | [java](src/m03_concurrency/L030_VolatileAndTheJavaMemoryModel.java) |
-| 031 | Atomics and Compare-And-Swap | core |  |  |
-| 032 | Locks: ReentrantLock and ReadWriteLock | core |  |  |
-| 033 | wait, notify and Conditions | core |  |  |
-| 034 | Producer and Consumer with BlockingQueue | core |  |  |
-| 035 | Thread Pools and ExecutorService | core |  |  |
+| ✅ 031 | Atomics and Compare-And-Swap | core | [md](src/m03_concurrency/L031_AtomicsAndCompareAndSwap.md) | [java](src/m03_concurrency/L031_AtomicsAndCompareAndSwap.java) |
+| ✅ 032 | Locks: ReentrantLock and ReadWriteLock | core | [md](src/m03_concurrency/L032_LocksReentrantLockAndReadWriteLock.md) | [java](src/m03_concurrency/L032_LocksReentrantLockAndReadWriteLock.java) |
+| ✅ 033 | wait, notify and Conditions | core | [md](src/m03_concurrency/L033_WaitNotifyAndConditions.md) | [java](src/m03_concurrency/L033_WaitNotifyAndConditions.java) |
+| ✅ 034 | Producer and Consumer with BlockingQueue | core | [md](src/m03_concurrency/L034_ProducerAndConsumerWithBlockingQueue.md) | [java](src/m03_concurrency/L034_ProducerAndConsumerWithBlockingQueue.java) |
+| ✅ 035 | Thread Pools and ExecutorService | core | [md](src/m03_concurrency/L035_ThreadPoolsAndExecutorService.md) | [java](src/m03_concurrency/L035_ThreadPoolsAndExecutorService.java) |
 | 036 | Sizing Thread Pools | advanced |  |  |
 | 037 | CompletableFuture | core |  |  |
 | 038 | Concurrent Collections and ConcurrentHashMap | advanced |  |  |
