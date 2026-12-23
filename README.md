@@ -22,7 +22,7 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 4. Answer the interview questions before reading the answers. Do the exercises.
 5. Next day, reread only the cheat-sheet.
 
-## Progress: 4 / 228 written
+## Progress: 6 / 228 written
 
 ## Java Core for Backend
 
@@ -31,8 +31,8 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 | ✅ 001 | How Java Runs: javac, Bytecode, JVM, JIT | basic | [md](src/m01_java_core/L001_HowJavaRunsJavacBytecodeJVMJIT.md) | [java](src/m01_java_core/L001_HowJavaRunsJavacBytecodeJVMJIT.java) |
 | ✅ 002 | Memory: Stack, Heap and References | basic | [md](src/m01_java_core/L002_MemoryStackHeapAndReferences.md) | [java](src/m01_java_core/L002_MemoryStackHeapAndReferences.java) |
 | ✅ 003 | equals and hashCode | basic | [md](src/m01_java_core/L003_EqualsAndHashCode.md) | [java](src/m01_java_core/L003_EqualsAndHashCode.java) |
-| 004 | Strings, Immutability and the String Pool | basic |  |  |
-| 005 | OOP: Encapsulation, Inheritance, Polymorphism, Abstraction | basic |  |  |
+| ✅ 004 | Strings, Immutability and the String Pool | basic | [md](src/m01_java_core/L004_StringsImmutabilityAndTheStringPool.md) | [java](src/m01_java_core/L004_StringsImmutabilityAndTheStringPool.java) |
+| ✅ 005 | OOP: Encapsulation, Inheritance, Polymorphism, Abstraction | basic | [md](src/m01_java_core/L005_OOPEncapsulationInheritancePolymorphismAbstraction.md) | [java](src/m01_java_core/L005_OOPEncapsulationInheritancePolymorphismAbstraction.java) |
 | 006 | Interfaces, Abstract Classes and Composition | basic |  |  |
 | 007 | Records, Sealed Types and Pattern Matching | core |  |  |
 | 008 | Enums | basic |  |  |
