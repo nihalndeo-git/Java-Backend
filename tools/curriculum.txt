@@ -1,0 +1,285 @@
+# Source of truth for the roadmap. "@ folder | Module | language", then "Title | level" (b=basic c=core a=advanced).
+@ m01_java_core | Java Core for Backend | java
+How Java Runs: javac, Bytecode, JVM, JIT | b
+Memory: Stack, Heap and References | b
+equals and hashCode | b
+Strings, Immutability and the String Pool | b
+OOP: Encapsulation, Inheritance, Polymorphism, Abstraction | b
+Interfaces, Abstract Classes and Composition | b
+Records, Sealed Types and Pattern Matching | c
+Enums | b
+Exceptions and Error Handling Design | c
+Generics, Wildcards and Type Erasure | c
+Collections: Choosing List, Set, Map and Queue | b
+HashMap Internals | c
+Lambdas and Functional Interfaces | c
+Streams | c
+Optional | b
+Designing Immutable Classes | c
+Dates, Times and Time Zones | c
+Files, IO and NIO | c
+Annotations and Reflection | a
+
+@ m02_jvm | JVM and Performance | java
+Class Loading | a
+JVM Memory Areas | c
+Garbage Collection Basics | c
+Modern Collectors: G1 and ZGC | a
+Memory Leaks and Heap Dumps | a
+Thread Dumps and Profiling | a
+Benchmarking Without Fooling Yourself | a
+
+@ m03_concurrency | Concurrency | java
+Threads and Their Lifecycle | b
+Race Conditions | c
+synchronized and Monitors | c
+volatile and the Java Memory Model | a
+Atomics and Compare-And-Swap | c
+Locks: ReentrantLock and ReadWriteLock | c
+wait, notify and Conditions | c
+Producer and Consumer with BlockingQueue | c
+Thread Pools and ExecutorService | c
+Sizing Thread Pools | a
+CompletableFuture | c
+Concurrent Collections and ConcurrentHashMap | a
+Semaphores, Latches and Barriers | c
+Deadlock, Livelock and Starvation | c
+ThreadLocal | a
+Virtual Threads | a
+Structured Concurrency and Cancellation | a
+
+@ m04_design | Design Principles and Patterns | java
+SOLID | c
+Dependency Injection From Scratch | c
+Singleton | c
+Factory and Abstract Factory | c
+Builder | b
+Strategy | b
+Observer | c
+Decorator | c
+Adapter and Facade | b
+Proxy | c
+Template Method and Chain of Responsibility | c
+State Machines | c
+LLD: LRU Cache | c
+LLD: Parking Lot | c
+LLD: Rate Limiter | c
+LLD: Splitwise | a
+LLD: Elevator | a
+
+@ m05_web | Networking and HTTP | java
+What Happens When You Type a URL | b
+TCP and UDP | c
+DNS | b
+TLS and HTTPS | c
+HTTP Methods, Status Codes and Headers | b
+HTTP/1.1, HTTP/2 and HTTP/3 | c
+Cookies, Sessions and Tokens | c
+Build an HTTP Server From Sockets | c
+Blocking, Non-blocking and Event Loops | a
+Load Balancers and Reverse Proxies | c
+WebSockets, SSE and Polling | c
+Timeouts | c
+
+@ m06_sql | Databases and SQL | java
+The Relational Model and Keys | b
+SELECT, WHERE and NULL | b
+Joins | b
+Aggregation, GROUP BY and HAVING | b
+Subqueries and CTEs | c
+Window Functions | c
+Normalisation and Denormalisation | c
+Constraints and Schema Design | c
+B-Tree Indexes | c
+Composite, Covering and Partial Indexes | a
+Reading Query Plans | a
+JDBC and Prepared Statements | b
+Connection Pools | c
+Pagination | c
+Migrations Without Downtime | a
+NoSQL: Key-Value, Document, Column and Graph | c
+
+@ m07_transactions | Transactions and Storage | java
+ACID | c
+Isolation Levels and Anomalies | a
+MVCC | a
+Pessimistic and Optimistic Locking | c
+Database Deadlocks | c
+Write-Ahead Logging and Durability | a
+B-Trees vs LSM Trees | a
+Replication | c
+Partitioning and Sharding | a
+
+@ m08_spring | Spring and Spring Boot | java
+Inversion of Control and the Container | c
+Bean Scopes and Lifecycle | c
+Auto-configuration and Starters | c
+Configuration and Profiles | b
+REST Controllers | b
+Request Lifecycle: Filters, Interceptors, DispatcherServlet | c
+Validation | b
+Global Error Handling | c
+AOP and Proxies | a
+@Transactional Deep Dive | a
+Scheduling and Async | c
+Actuator | c
+Testing Spring Applications | c
+
+@ m09_persistence | JPA and Hibernate | java
+Entities and the Persistence Context | c
+Relationships | c
+Lazy Loading and the N+1 Problem | a
+Fetch Strategies and Projections | a
+Spring Data Repositories | c
+Locking and Versioning in JPA | c
+Batching and Performance | a
+When to Skip the ORM | c
+
+@ m10_api_security | API Design and Security | java
+REST Resource Design | c
+Versioning and Compatibility | c
+Idempotency | c
+Errors and Problem Details | c
+gRPC and GraphQL | c
+OpenAPI and Contract First | c
+Password Storage | c
+Authentication with Sessions and JWT | c
+OAuth 2.0 and OpenID Connect | a
+Authorisation: RBAC, ABAC and IDOR | c
+SQL Injection and Input Handling | c
+XSS, CSRF and CORS | c
+Secrets and Encryption | c
+
+@ m11_caching | Caching and Redis | java
+Caching Strategies | c
+Eviction Policies | c
+Invalidation and Consistency | a
+Cache Stampede, Penetration and Avalanche | a
+Redis Data Structures | c
+Redis Persistence and Replication | a
+Distributed Locks | a
+Distributed Rate Limiting | a
+CDNs | b
+
+@ m12_messaging | Messaging and Async Processing | java
+Queues and Publish-Subscribe | c
+Delivery Guarantees | c
+Kafka: Topics, Partitions and Consumer Groups | c
+Kafka: Ordering, Offsets and Rebalancing | a
+RabbitMQ and Choosing a Broker | c
+Retries, Backoff and Dead Letter Queues | c
+Idempotent Consumers | c
+The Transactional Outbox | a
+Sagas | a
+Event Sourcing and CQRS | a
+
+@ m13_distributed | Distributed Systems | java
+Why Distributed Systems Are Hard | c
+CAP and PACELC | c
+Consistency Models | a
+Quorums | a
+Leader Election and Raft | a
+Clocks and Ordering | a
+Consistent Hashing | c
+Unique Id Generation | c
+Bloom Filters and Sketches | a
+Circuit Breakers and Bulkheads | c
+Service Discovery and API Gateways | c
+Monolith or Microservices | c
+Two-Phase Commit and Why to Avoid It | a
+
+@ m14_delivery | Testing, DevOps and Observability | java
+The Test Pyramid and Test Doubles | b
+Testcontainers and Integration Tests | c
+Load Testing | c
+Git for Teams | b
+Linux for Backend Engineers | b
+Docker | c
+Kubernetes | a
+CI and CD | c
+Deployment Strategies | c
+Logs, Metrics and Traces | c
+SLOs, Alerting and Incidents | c
+
+@ m15_system_design | System Design | java
+A Method for Design Interviews | c
+Back-of-the-Envelope Estimation | c
+Design a URL Shortener | c
+Design a Rate Limiter | c
+Design a Notification System | c
+Design a News Feed | a
+Design a Chat System | a
+Design File Storage | a
+Design Video Streaming | a
+Design Ride Matching | a
+Design a Payment System | a
+Design Search Autocomplete | a
+Design a Job Scheduler | a
+Design a Web Crawler | a
+Design a Metrics Platform | a
+
+@ m16_python | Python for AI | python
+Python for Java Developers | b
+Data Structures and Comprehensions | b
+Functions, Decorators and Generators | c
+Classes, Dataclasses and Typing | b
+asyncio | c
+NumPy and Vectorised Thinking | c
+pandas | c
+FastAPI and Pydantic | c
+
+@ m17_ml | Machine Learning Foundations | python
+What Learning From Data Means | b
+Vectors, Matrices and Dot Products | b
+Probability You Actually Need | c
+Linear Regression and Gradient Descent | c
+Logistic Regression and Classification | c
+Train, Validation, Test and Overfitting | c
+Precision, Recall and Other Metrics | c
+Decision Trees and Ensembles | c
+A Neural Network From Scratch | a
+Backpropagation | a
+Embeddings | c
+
+@ m18_llm | How LLMs Work | python
+Next-Word Prediction, Temperature and Sampling | b
+Tokens and Tokenisers | b
+From N-grams to Neural Language Models | c
+Attention | a
+The Transformer Block | a
+Positions and Context Windows | c
+How Models Are Trained: Pretraining to Preference Tuning | c
+Fine-Tuning and LoRA | a
+Inference: KV Cache, Batching and Quantisation | a
+Hallucination and Its Limits | c
+
+@ m19_llm_apps | Building With LLMs | python
+Calling a Model API | b
+Prompt Engineering | c
+Structured Output | c
+Streaming | c
+Tool Use | c
+Conversation State and Context Management | a
+Prompt Caching, Cost and Latency | c
+Errors, Retries and Rate Limits | c
+Prompt Injection and Safety | a
+
+@ m20_rag_agents | Retrieval and Agents | python
+Vector Search | c
+Approximate Nearest Neighbours: HNSW and IVF | a
+Chunking | c
+Retrieval Augmented Generation End to End | c
+Hybrid Search and Reranking | a
+Evaluating Retrieval | c
+The Agent Loop | c
+Designing Tools for Agents | c
+Model Context Protocol | c
+Memory and Multi-Agent Patterns | a
+
+@ m21_ai_production | Evals and AI in Production | python
+Evals: Measuring LLM Systems | c
+LLM as a Judge | a
+Guardrails | c
+Monitoring AI Systems | c
+Serving AI Behind a Java Backend | c
+AI System Design: A Support Assistant | a

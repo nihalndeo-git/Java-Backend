@@ -1,0 +1,371 @@
+# BACKENDMASTER: Java backend and AI, from basics to mastery
+
+**243 lessons**, to be read in order. Each has two files side by side:
+
+- `L###_Name.md`: deep notes. The problem, the mental model, what happens under the hood, the journey from the naive way to the production way, dry runs, traps, interview questions with answers, a cheat-sheet and exercises.
+- `L###_Name.java` or `.py`: runnable code that *shows* the behaviour, including the naive version failing, and checks every claim it prints.
+
+## Run
+
+```bash
+./run.sh 3          # run lesson 3
+./run.sh all        # run every lesson written so far
+```
+Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is 21 or newer, otherwise a JDK in Docker.
+
+## How to study one lesson (about 45 minutes)
+1. Read sections 1 to 3, then close the file and explain the idea aloud.
+2. Predict the output of the code, then run it.
+3. Read the rest. Break something in the code and watch the check fail.
+4. Answer the interview questions before reading the answers. Do the exercises.
+5. Next day, reread only the cheat-sheet.
+
+## Progress: 4 / 243 written
+
+## Java Core for Backend
+
+| # | Lesson | Level | Notes | Code |
+|---|---|---|---|---|
+| ✅ 001 | How Java Runs: javac, Bytecode, JVM, JIT | basic | [md](src/m01_java_core/L001_HowJavaRunsJavacBytecodeJVMJIT.md) | [java](src/m01_java_core/L001_HowJavaRunsJavacBytecodeJVMJIT.java) |
+| ✅ 002 | Memory: Stack, Heap and References | basic | [md](src/m01_java_core/L002_MemoryStackHeapAndReferences.md) | [java](src/m01_java_core/L002_MemoryStackHeapAndReferences.java) |
+| ✅ 003 | equals and hashCode | basic | [md](src/m01_java_core/L003_EqualsAndHashCode.md) | [java](src/m01_java_core/L003_EqualsAndHashCode.java) |
+| 004 | Strings, Immutability and the String Pool | basic |  |  |
+| 005 | OOP: Encapsulation, Inheritance, Polymorphism, Abstraction | basic |  |  |
+| 006 | Interfaces, Abstract Classes and Composition | basic |  |  |
+| 007 | Records, Sealed Types and Pattern Matching | core |  |  |
+| 008 | Enums | basic |  |  |
+| 009 | Exceptions and Error Handling Design | core |  |  |
+| 010 | Generics, Wildcards and Type Erasure | core |  |  |
+| 011 | Collections: Choosing List, Set, Map and Queue | basic |  |  |
+| 012 | HashMap Internals | core |  |  |
+| 013 | Lambdas and Functional Interfaces | core |  |  |
+| 014 | Streams | core |  |  |
+| 015 | Optional | basic |  |  |
+| 016 | Designing Immutable Classes | core |  |  |
+| 017 | Dates, Times and Time Zones | core |  |  |
+| 018 | Files, IO and NIO | core |  |  |
+| 019 | Annotations and Reflection | advanced |  |  |
+
+## JVM and Performance
+
+| # | Lesson | Level | Notes | Code |
+|---|---|---|---|---|
+| 020 | Class Loading | advanced |  |  |
+| 021 | JVM Memory Areas | core |  |  |
+| 022 | Garbage Collection Basics | core |  |  |
+| 023 | Modern Collectors: G1 and ZGC | advanced |  |  |
+| 024 | Memory Leaks and Heap Dumps | advanced |  |  |
+| 025 | Thread Dumps and Profiling | advanced |  |  |
+| 026 | Benchmarking Without Fooling Yourself | advanced |  |  |
+
+## Concurrency
+
+| # | Lesson | Level | Notes | Code |
+|---|---|---|---|---|
+| 027 | Threads and Their Lifecycle | basic |  |  |
+| 028 | Race Conditions | core |  |  |
+| 029 | synchronized and Monitors | core |  |  |
+| 030 | volatile and the Java Memory Model | advanced |  |  |
+| 031 | Atomics and Compare-And-Swap | core |  |  |
+| 032 | Locks: ReentrantLock and ReadWriteLock | core |  |  |
+| 033 | wait, notify and Conditions | core |  |  |
+| 034 | Producer and Consumer with BlockingQueue | core |  |  |
+| 035 | Thread Pools and ExecutorService | core |  |  |
+| 036 | Sizing Thread Pools | advanced |  |  |
+| 037 | CompletableFuture | core |  |  |
+| 038 | Concurrent Collections and ConcurrentHashMap | advanced |  |  |
+| 039 | Semaphores, Latches and Barriers | core |  |  |
+| 040 | Deadlock, Livelock and Starvation | core |  |  |
+| 041 | ThreadLocal | advanced |  |  |
+| 042 | Virtual Threads | advanced |  |  |
+| 043 | Structured Concurrency and Cancellation | advanced |  |  |
+
+## Design Principles and Patterns
+
+| # | Lesson | Level | Notes | Code |
+|---|---|---|---|---|
+| 044 | SOLID | core |  |  |
+| 045 | Dependency Injection From Scratch | core |  |  |
+| 046 | Singleton | core |  |  |
+| 047 | Factory and Abstract Factory | core |  |  |
+| 048 | Builder | basic |  |  |
+| 049 | Strategy | basic |  |  |
+| 050 | Observer | core |  |  |
+| 051 | Decorator | core |  |  |
+| 052 | Adapter and Facade | basic |  |  |
+| 053 | Proxy | core |  |  |
+| 054 | Template Method and Chain of Responsibility | core |  |  |
+| 055 | State Machines | core |  |  |
+| 056 | LLD: LRU Cache | core |  |  |
+| 057 | LLD: Parking Lot | core |  |  |
+| 058 | LLD: Rate Limiter | core |  |  |
+| 059 | LLD: Splitwise | advanced |  |  |
+| 060 | LLD: Elevator | advanced |  |  |
+
+## Networking and HTTP
+
+| # | Lesson | Level | Notes | Code |
+|---|---|---|---|---|
+| 061 | What Happens When You Type a URL | basic |  |  |
+| 062 | TCP and UDP | core |  |  |
+| 063 | DNS | basic |  |  |
+| 064 | TLS and HTTPS | core |  |  |
+| 065 | HTTP Methods, Status Codes and Headers | basic |  |  |
+| 066 | HTTP/1.1, HTTP/2 and HTTP/3 | core |  |  |
+| 067 | Cookies, Sessions and Tokens | core |  |  |
+| 068 | Build an HTTP Server From Sockets | core |  |  |
+| 069 | Blocking, Non-blocking and Event Loops | advanced |  |  |
+| 070 | Load Balancers and Reverse Proxies | core |  |  |
+| 071 | WebSockets, SSE and Polling | core |  |  |
+| 072 | Timeouts | core |  |  |
+
+## Databases and SQL
+
+| # | Lesson | Level | Notes | Code |
+|---|---|---|---|---|
+| 073 | The Relational Model and Keys | basic |  |  |
+| 074 | SELECT, WHERE and NULL | basic |  |  |
+| 075 | Joins | basic |  |  |
+| 076 | Aggregation, GROUP BY and HAVING | basic |  |  |
+| 077 | Subqueries and CTEs | core |  |  |
+| 078 | Window Functions | core |  |  |
+| 079 | Normalisation and Denormalisation | core |  |  |
+| 080 | Constraints and Schema Design | core |  |  |
+| 081 | B-Tree Indexes | core |  |  |
+| 082 | Composite, Covering and Partial Indexes | advanced |  |  |
+| 083 | Reading Query Plans | advanced |  |  |
+| 084 | JDBC and Prepared Statements | basic |  |  |
+| 085 | Connection Pools | core |  |  |
+| 086 | Pagination | core |  |  |
+| 087 | Migrations Without Downtime | advanced |  |  |
+| 088 | NoSQL: Key-Value, Document, Column and Graph | core |  |  |
+
+## Transactions and Storage
+
+| # | Lesson | Level | Notes | Code |
+|---|---|---|---|---|
+| 089 | ACID | core |  |  |
+| 090 | Isolation Levels and Anomalies | advanced |  |  |
+| 091 | MVCC | advanced |  |  |
+| 092 | Pessimistic and Optimistic Locking | core |  |  |
+| 093 | Database Deadlocks | core |  |  |
+| 094 | Write-Ahead Logging and Durability | advanced |  |  |
+| 095 | B-Trees vs LSM Trees | advanced |  |  |
+| 096 | Replication | core |  |  |
+| 097 | Partitioning and Sharding | advanced |  |  |
+
+## Spring and Spring Boot
+
+| # | Lesson | Level | Notes | Code |
+|---|---|---|---|---|
+| 098 | Inversion of Control and the Container | core |  |  |
+| 099 | Bean Scopes and Lifecycle | core |  |  |
+| 100 | Auto-configuration and Starters | core |  |  |
+| 101 | Configuration and Profiles | basic |  |  |
+| 102 | REST Controllers | basic |  |  |
+| 103 | Request Lifecycle: Filters, Interceptors, DispatcherServlet | core |  |  |
+| 104 | Validation | basic |  |  |
+| 105 | Global Error Handling | core |  |  |
+| 106 | AOP and Proxies | advanced |  |  |
+| 107 | @Transactional Deep Dive | advanced |  |  |
+| 108 | Scheduling and Async | core |  |  |
+| 109 | Actuator | core |  |  |
+| 110 | Testing Spring Applications | core |  |  |
+
+## JPA and Hibernate
+
+| # | Lesson | Level | Notes | Code |
+|---|---|---|---|---|
+| 111 | Entities and the Persistence Context | core |  |  |
+| 112 | Relationships | core |  |  |
+| 113 | Lazy Loading and the N+1 Problem | advanced |  |  |
+| 114 | Fetch Strategies and Projections | advanced |  |  |
+| 115 | Spring Data Repositories | core |  |  |
+| 116 | Locking and Versioning in JPA | core |  |  |
+| 117 | Batching and Performance | advanced |  |  |
+| 118 | When to Skip the ORM | core |  |  |
+
+## API Design and Security
+
+| # | Lesson | Level | Notes | Code |
+|---|---|---|---|---|
+| 119 | REST Resource Design | core |  |  |
+| 120 | Versioning and Compatibility | core |  |  |
+| 121 | Idempotency | core |  |  |
+| 122 | Errors and Problem Details | core |  |  |
+| 123 | gRPC and GraphQL | core |  |  |
+| 124 | OpenAPI and Contract First | core |  |  |
+| 125 | Password Storage | core |  |  |
+| 126 | Authentication with Sessions and JWT | core |  |  |
+| 127 | OAuth 2.0 and OpenID Connect | advanced |  |  |
+| 128 | Authorisation: RBAC, ABAC and IDOR | core |  |  |
+| 129 | SQL Injection and Input Handling | core |  |  |
+| 130 | XSS, CSRF and CORS | core |  |  |
+| 131 | Secrets and Encryption | core |  |  |
+
+## Caching and Redis
+
+| # | Lesson | Level | Notes | Code |
+|---|---|---|---|---|
+| 132 | Caching Strategies | core |  |  |
+| 133 | Eviction Policies | core |  |  |
+| 134 | Invalidation and Consistency | advanced |  |  |
+| 135 | Cache Stampede, Penetration and Avalanche | advanced |  |  |
+| 136 | Redis Data Structures | core |  |  |
+| 137 | Redis Persistence and Replication | advanced |  |  |
+| 138 | Distributed Locks | advanced |  |  |
+| 139 | Distributed Rate Limiting | advanced |  |  |
+| 140 | CDNs | basic |  |  |
+
+## Messaging and Async Processing
+
+| # | Lesson | Level | Notes | Code |
+|---|---|---|---|---|
+| 141 | Queues and Publish-Subscribe | core |  |  |
+| 142 | Delivery Guarantees | core |  |  |
+| 143 | Kafka: Topics, Partitions and Consumer Groups | core |  |  |
+| 144 | Kafka: Ordering, Offsets and Rebalancing | advanced |  |  |
+| 145 | RabbitMQ and Choosing a Broker | core |  |  |
+| 146 | Retries, Backoff and Dead Letter Queues | core |  |  |
+| 147 | Idempotent Consumers | core |  |  |
+| 148 | The Transactional Outbox | advanced |  |  |
+| 149 | Sagas | advanced |  |  |
+| 150 | Event Sourcing and CQRS | advanced |  |  |
+
+## Distributed Systems
+
+| # | Lesson | Level | Notes | Code |
+|---|---|---|---|---|
+| 151 | Why Distributed Systems Are Hard | core |  |  |
+| 152 | CAP and PACELC | core |  |  |
+| 153 | Consistency Models | advanced |  |  |
+| 154 | Quorums | advanced |  |  |
+| 155 | Leader Election and Raft | advanced |  |  |
+| 156 | Clocks and Ordering | advanced |  |  |
+| 157 | Consistent Hashing | core |  |  |
+| 158 | Unique Id Generation | core |  |  |
+| 159 | Bloom Filters and Sketches | advanced |  |  |
+| 160 | Circuit Breakers and Bulkheads | core |  |  |
+| 161 | Service Discovery and API Gateways | core |  |  |
+| 162 | Monolith or Microservices | core |  |  |
+| 163 | Two-Phase Commit and Why to Avoid It | advanced |  |  |
+
+## Testing, DevOps and Observability
+
+| # | Lesson | Level | Notes | Code |
+|---|---|---|---|---|
+| 164 | The Test Pyramid and Test Doubles | basic |  |  |
+| 165 | Testcontainers and Integration Tests | core |  |  |
+| 166 | Load Testing | core |  |  |
+| 167 | Git for Teams | basic |  |  |
+| 168 | Linux for Backend Engineers | basic |  |  |
+| 169 | Docker | core |  |  |
+| 170 | Kubernetes | advanced |  |  |
+| 171 | CI and CD | core |  |  |
+| 172 | Deployment Strategies | core |  |  |
+| 173 | Logs, Metrics and Traces | core |  |  |
+| 174 | SLOs, Alerting and Incidents | core |  |  |
+
+## System Design
+
+| # | Lesson | Level | Notes | Code |
+|---|---|---|---|---|
+| 175 | A Method for Design Interviews | core |  |  |
+| 176 | Back-of-the-Envelope Estimation | core |  |  |
+| 177 | Design a URL Shortener | core |  |  |
+| 178 | Design a Rate Limiter | core |  |  |
+| 179 | Design a Notification System | core |  |  |
+| 180 | Design a News Feed | advanced |  |  |
+| 181 | Design a Chat System | advanced |  |  |
+| 182 | Design File Storage | advanced |  |  |
+| 183 | Design Video Streaming | advanced |  |  |
+| 184 | Design Ride Matching | advanced |  |  |
+| 185 | Design a Payment System | advanced |  |  |
+| 186 | Design Search Autocomplete | advanced |  |  |
+| 187 | Design a Job Scheduler | advanced |  |  |
+| 188 | Design a Web Crawler | advanced |  |  |
+| 189 | Design a Metrics Platform | advanced |  |  |
+
+## Python for AI
+
+| # | Lesson | Level | Notes | Code |
+|---|---|---|---|---|
+| 190 | Python for Java Developers | basic |  |  |
+| 191 | Data Structures and Comprehensions | basic |  |  |
+| 192 | Functions, Decorators and Generators | core |  |  |
+| 193 | Classes, Dataclasses and Typing | basic |  |  |
+| 194 | asyncio | core |  |  |
+| 195 | NumPy and Vectorised Thinking | core |  |  |
+| 196 | pandas | core |  |  |
+| 197 | FastAPI and Pydantic | core |  |  |
+
+## Machine Learning Foundations
+
+| # | Lesson | Level | Notes | Code |
+|---|---|---|---|---|
+| 198 | What Learning From Data Means | basic |  |  |
+| 199 | Vectors, Matrices and Dot Products | basic |  |  |
+| 200 | Probability You Actually Need | core |  |  |
+| 201 | Linear Regression and Gradient Descent | core |  |  |
+| 202 | Logistic Regression and Classification | core |  |  |
+| 203 | Train, Validation, Test and Overfitting | core |  |  |
+| 204 | Precision, Recall and Other Metrics | core |  |  |
+| 205 | Decision Trees and Ensembles | core |  |  |
+| 206 | A Neural Network From Scratch | advanced |  |  |
+| 207 | Backpropagation | advanced |  |  |
+| 208 | Embeddings | core |  |  |
+
+## How LLMs Work
+
+| # | Lesson | Level | Notes | Code |
+|---|---|---|---|---|
+| ✅ 209 | Next-Word Prediction, Temperature and Sampling | basic | [md](src/m18_llm/L209_NextWordPredictionTemperatureAndSampling.md) | [py](src/m18_llm/L209_NextWordPredictionTemperatureAndSampling.py) |
+| 210 | Tokens and Tokenisers | basic |  |  |
+| 211 | From N-grams to Neural Language Models | core |  |  |
+| 212 | Attention | advanced |  |  |
+| 213 | The Transformer Block | advanced |  |  |
+| 214 | Positions and Context Windows | core |  |  |
+| 215 | How Models Are Trained: Pretraining to Preference Tuning | core |  |  |
+| 216 | Fine-Tuning and LoRA | advanced |  |  |
+| 217 | Inference: KV Cache, Batching and Quantisation | advanced |  |  |
+| 218 | Hallucination and Its Limits | core |  |  |
+
+## Building With LLMs
+
+| # | Lesson | Level | Notes | Code |
+|---|---|---|---|---|
+| 219 | Calling a Model API | basic |  |  |
+| 220 | Prompt Engineering | core |  |  |
+| 221 | Structured Output | core |  |  |
+| 222 | Streaming | core |  |  |
+| 223 | Tool Use | core |  |  |
+| 224 | Conversation State and Context Management | advanced |  |  |
+| 225 | Prompt Caching, Cost and Latency | core |  |  |
+| 226 | Errors, Retries and Rate Limits | core |  |  |
+| 227 | Prompt Injection and Safety | advanced |  |  |
+
+## Retrieval and Agents
+
+| # | Lesson | Level | Notes | Code |
+|---|---|---|---|---|
+| 228 | Vector Search | core |  |  |
+| 229 | Approximate Nearest Neighbours: HNSW and IVF | advanced |  |  |
+| 230 | Chunking | core |  |  |
+| 231 | Retrieval Augmented Generation End to End | core |  |  |
+| 232 | Hybrid Search and Reranking | advanced |  |  |
+| 233 | Evaluating Retrieval | core |  |  |
+| 234 | The Agent Loop | core |  |  |
+| 235 | Designing Tools for Agents | core |  |  |
+| 236 | Model Context Protocol | core |  |  |
+| 237 | Memory and Multi-Agent Patterns | advanced |  |  |
+
+## Evals and AI in Production
+
+| # | Lesson | Level | Notes | Code |
+|---|---|---|---|---|
+| 238 | Evals: Measuring LLM Systems | core |  |  |
+| 239 | LLM as a Judge | advanced |  |  |
+| 240 | Guardrails | core |  |  |
+| 241 | Monitoring AI Systems | core |  |  |
+| 242 | Serving AI Behind a Java Backend | core |  |  |
+| 243 | AI System Design: A Support Assistant | advanced |  |  |
