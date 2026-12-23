@@ -22,7 +22,7 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 4. Answer the interview questions before reading the answers. Do the exercises.
 5. Next day, reread only the cheat-sheet.
 
-## Progress: 13 / 228 written
+## Progress: 17 / 228 written
 
 ## Java Core for Backend
 
@@ -40,10 +40,10 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 | ✅ 010 | Generics, Wildcards and Type Erasure | core | [md](src/m01_java_core/L010_GenericsWildcardsAndTypeErasure.md) | [java](src/m01_java_core/L010_GenericsWildcardsAndTypeErasure.java) |
 | ✅ 011 | Collections: Choosing List, Set, Map and Queue | basic | [md](src/m01_java_core/L011_CollectionsChoosingListSetMapAndQueue.md) | [java](src/m01_java_core/L011_CollectionsChoosingListSetMapAndQueue.java) |
 | ✅ 012 | HashMap Internals | core | [md](src/m01_java_core/L012_HashMapInternals.md) | [java](src/m01_java_core/L012_HashMapInternals.java) |
-| 013 | Lambdas and Functional Interfaces | core |  |  |
-| 014 | Streams | core |  |  |
-| 015 | Optional | basic |  |  |
-| 016 | Designing Immutable Classes | core |  |  |
+| ✅ 013 | Lambdas and Functional Interfaces | core | [md](src/m01_java_core/L013_LambdasAndFunctionalInterfaces.md) | [java](src/m01_java_core/L013_LambdasAndFunctionalInterfaces.java) |
+| ✅ 014 | Streams | core | [md](src/m01_java_core/L014_Streams.md) | [java](src/m01_java_core/L014_Streams.java) |
+| ✅ 015 | Optional | basic | [md](src/m01_java_core/L015_Optional.md) | [java](src/m01_java_core/L015_Optional.java) |
+| ✅ 016 | Designing Immutable Classes | core | [md](src/m01_java_core/L016_DesigningImmutableClasses.md) | [java](src/m01_java_core/L016_DesigningImmutableClasses.java) |
 | 017 | Dates, Times and Time Zones | core |  |  |
 | 018 | Files, IO and NIO | core |  |  |
 | 019 | Annotations and Reflection | advanced |  |  |
