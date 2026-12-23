@@ -22,7 +22,7 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 4. Answer the interview questions before reading the answers. Do the exercises.
 5. Next day, reread only the cheat-sheet.
 
-## Progress: 17 / 228 written
+## Progress: 20 / 228 written
 
 ## Java Core for Backend
 
@@ -44,9 +44,9 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 | ✅ 014 | Streams | core | [md](src/m01_java_core/L014_Streams.md) | [java](src/m01_java_core/L014_Streams.java) |
 | ✅ 015 | Optional | basic | [md](src/m01_java_core/L015_Optional.md) | [java](src/m01_java_core/L015_Optional.java) |
 | ✅ 016 | Designing Immutable Classes | core | [md](src/m01_java_core/L016_DesigningImmutableClasses.md) | [java](src/m01_java_core/L016_DesigningImmutableClasses.java) |
-| 017 | Dates, Times and Time Zones | core |  |  |
-| 018 | Files, IO and NIO | core |  |  |
-| 019 | Annotations and Reflection | advanced |  |  |
+| ✅ 017 | Dates, Times and Time Zones | core | [md](src/m01_java_core/L017_DatesTimesAndTimeZones.md) | [java](src/m01_java_core/L017_DatesTimesAndTimeZones.java) |
+| ✅ 018 | Files, IO and NIO | core | [md](src/m01_java_core/L018_FilesIOAndNIO.md) | [java](src/m01_java_core/L018_FilesIOAndNIO.java) |
+| ✅ 019 | Annotations and Reflection | advanced | [md](src/m01_java_core/L019_AnnotationsAndReflection.md) | [java](src/m01_java_core/L019_AnnotationsAndReflection.java) |
 
 ## JVM and Performance
 
