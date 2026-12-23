@@ -22,7 +22,7 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 4. Answer the interview questions before reading the answers. Do the exercises.
 5. Next day, reread only the cheat-sheet.
 
-## Progress: 27 / 228 written
+## Progress: 31 / 228 written
 
 ## Java Core for Backend
 
@@ -64,10 +64,10 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 
 | # | Lesson | Level | Notes | Code |
 |---|---|---|---|---|
-| 027 | Threads and Their Lifecycle | basic |  |  |
-| 028 | Race Conditions | core |  |  |
-| 029 | synchronized and Monitors | core |  |  |
-| 030 | volatile and the Java Memory Model | advanced |  |  |
+| ✅ 027 | Threads and Their Lifecycle | basic | [md](src/m03_concurrency/L027_ThreadsAndTheirLifecycle.md) | [java](src/m03_concurrency/L027_ThreadsAndTheirLifecycle.java) |
+| ✅ 028 | Race Conditions | core | [md](src/m03_concurrency/L028_RaceConditions.md) | [java](src/m03_concurrency/L028_RaceConditions.java) |
+| ✅ 029 | synchronized and Monitors | core | [md](src/m03_concurrency/L029_SynchronizedAndMonitors.md) | [java](src/m03_concurrency/L029_SynchronizedAndMonitors.java) |
+| ✅ 030 | volatile and the Java Memory Model | advanced | [md](src/m03_concurrency/L030_VolatileAndTheJavaMemoryModel.md) | [java](src/m03_concurrency/L030_VolatileAndTheJavaMemoryModel.java) |
 | 031 | Atomics and Compare-And-Swap | core |  |  |
 | 032 | Locks: ReentrantLock and ReadWriteLock | core |  |  |
 | 033 | wait, notify and Conditions | core |  |  |
