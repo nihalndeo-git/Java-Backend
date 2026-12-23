@@ -22,7 +22,7 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 4. Answer the interview questions before reading the answers. Do the exercises.
 5. Next day, reread only the cheat-sheet.
 
-## Progress: 56 / 228 written
+## Progress: 61 / 228 written
 
 ## Java Core for Backend
 
@@ -98,11 +98,11 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 | ✅ 053 | Proxy | core | [md](src/m04_design/L053_Proxy.md) | [java](src/m04_design/L053_Proxy.java) |
 | ✅ 054 | Template Method and Chain of Responsibility | core | [md](src/m04_design/L054_TemplateMethodAndChainOfResponsibility.md) | [java](src/m04_design/L054_TemplateMethodAndChainOfResponsibility.java) |
 | ✅ 055 | State Machines | core | [md](src/m04_design/L055_StateMachines.md) | [java](src/m04_design/L055_StateMachines.java) |
-| 056 | LLD: LRU Cache | core |  |  |
-| 057 | LLD: Parking Lot | core |  |  |
-| 058 | LLD: Rate Limiter | core |  |  |
-| 059 | LLD: Splitwise | advanced |  |  |
-| 060 | LLD: Elevator | advanced |  |  |
+| ✅ 056 | LLD: LRU Cache | core | [md](src/m04_design/L056_LLDLRUCache.md) | [java](src/m04_design/L056_LLDLRUCache.java) |
+| ✅ 057 | LLD: Parking Lot | core | [md](src/m04_design/L057_LLDParkingLot.md) | [java](src/m04_design/L057_LLDParkingLot.java) |
+| ✅ 058 | LLD: Rate Limiter | core | [md](src/m04_design/L058_LLDRateLimiter.md) | [java](src/m04_design/L058_LLDRateLimiter.java) |
+| ✅ 059 | LLD: Splitwise | advanced | [md](src/m04_design/L059_LLDSplitwise.md) | [java](src/m04_design/L059_LLDSplitwise.java) |
+| ✅ 060 | LLD: Elevator | advanced | [md](src/m04_design/L060_LLDElevator.md) | [java](src/m04_design/L060_LLDElevator.java) |
 
 ## Networking and HTTP
 
