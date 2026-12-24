@@ -22,7 +22,7 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 4. Answer the interview questions before reading the answers. Do the exercises.
 5. Next day, reread only the cheat-sheet.
 
-## Progress: 61 / 228 written
+## Progress: 67 / 228 written
 
 ## Java Core for Backend
 
@@ -108,12 +108,12 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 
 | # | Lesson | Level | Notes | Code |
 |---|---|---|---|---|
-| 061 | What Happens When You Type a URL | basic |  |  |
-| 062 | TCP and UDP | core |  |  |
-| 063 | DNS | basic |  |  |
-| 064 | TLS and HTTPS | core |  |  |
-| 065 | HTTP Methods, Status Codes and Headers | basic |  |  |
-| 066 | HTTP/1.1, HTTP/2 and HTTP/3 | core |  |  |
+| ✅ 061 | What Happens When You Type a URL | basic | [md](src/m05_web/L061_WhatHappensWhenYouTypeAURL.md) | [java](src/m05_web/L061_WhatHappensWhenYouTypeAURL.java) |
+| ✅ 062 | TCP and UDP | core | [md](src/m05_web/L062_TCPAndUDP.md) | [java](src/m05_web/L062_TCPAndUDP.java) |
+| ✅ 063 | DNS | basic | [md](src/m05_web/L063_DNS.md) | [java](src/m05_web/L063_DNS.java) |
+| ✅ 064 | TLS and HTTPS | core | [md](src/m05_web/L064_TLSAndHTTPS.md) | [java](src/m05_web/L064_TLSAndHTTPS.java) |
+| ✅ 065 | HTTP Methods, Status Codes and Headers | basic | [md](src/m05_web/L065_HTTPMethodsStatusCodesAndHeaders.md) | [java](src/m05_web/L065_HTTPMethodsStatusCodesAndHeaders.java) |
+| ✅ 066 | HTTP/1.1, HTTP/2 and HTTP/3 | core | [md](src/m05_web/L066_HTTP11HTTP2AndHTTP3.md) | [java](src/m05_web/L066_HTTP11HTTP2AndHTTP3.java) |
 | 067 | Cookies, Sessions and Tokens | core |  |  |
 | 068 | Build an HTTP Server From Sockets | core |  |  |
 | 069 | Blocking, Non-blocking and Event Loops | advanced |  |  |
