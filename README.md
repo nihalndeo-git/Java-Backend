@@ -22,7 +22,7 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 4. Answer the interview questions before reading the answers. Do the exercises.
 5. Next day, reread only the cheat-sheet.
 
-## Progress: 81 / 228 written
+## Progress: 89 / 228 written
 
 ## Java Core for Backend
 
@@ -133,14 +133,14 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 | ✅ 078 | Window Functions | core | [md](src/m06_sql/L078_WindowFunctions.md) | [py](src/m06_sql/L078_WindowFunctions.py) |
 | ✅ 079 | Normalisation and Denormalisation | core | [md](src/m06_sql/L079_NormalisationAndDenormalisation.md) | [py](src/m06_sql/L079_NormalisationAndDenormalisation.py) |
 | ✅ 080 | Constraints and Schema Design | core | [md](src/m06_sql/L080_ConstraintsAndSchemaDesign.md) | [py](src/m06_sql/L080_ConstraintsAndSchemaDesign.py) |
-| 081 | B-Tree Indexes | core |  |  |
-| 082 | Composite, Covering and Partial Indexes | advanced |  |  |
-| 083 | Reading Query Plans | advanced |  |  |
-| 084 | JDBC and Prepared Statements | basic |  |  |
-| 085 | Connection Pools | core |  |  |
-| 086 | Pagination | core |  |  |
-| 087 | Migrations Without Downtime | advanced |  |  |
-| 088 | NoSQL: Key-Value, Document, Column and Graph | core |  |  |
+| ✅ 081 | B-Tree Indexes | core | [md](src/m06_sql/L081_BTreeIndexes.md) | [py](src/m06_sql/L081_BTreeIndexes.py) |
+| ✅ 082 | Composite, Covering and Partial Indexes | advanced | [md](src/m06_sql/L082_CompositeCoveringAndPartialIndexes.md) | [py](src/m06_sql/L082_CompositeCoveringAndPartialIndexes.py) |
+| ✅ 083 | Reading Query Plans | advanced | [md](src/m06_sql/L083_ReadingQueryPlans.md) | [py](src/m06_sql/L083_ReadingQueryPlans.py) |
+| ✅ 084 | JDBC and Prepared Statements | basic | [md](src/m06_sql/L084_JDBCAndPreparedStatements.md) | [py](src/m06_sql/L084_JDBCAndPreparedStatements.py) |
+| ✅ 085 | Connection Pools | core | [md](src/m06_sql/L085_ConnectionPools.md) | [py](src/m06_sql/L085_ConnectionPools.py) |
+| ✅ 086 | Pagination | core | [md](src/m06_sql/L086_Pagination.md) | [py](src/m06_sql/L086_Pagination.py) |
+| ✅ 087 | Migrations Without Downtime | advanced | [md](src/m06_sql/L087_MigrationsWithoutDowntime.md) | [py](src/m06_sql/L087_MigrationsWithoutDowntime.py) |
+| ✅ 088 | NoSQL: Key-Value, Document, Column and Graph | core | [md](src/m06_sql/L088_NoSQLKeyValueDocumentColumnAndGraph.md) | [py](src/m06_sql/L088_NoSQLKeyValueDocumentColumnAndGraph.py) |
 
 ## Transactions and Storage
 

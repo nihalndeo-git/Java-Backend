@@ -37,6 +37,8 @@ def main():
             body.append(f"\n## {module}\n\n| # | Lesson | Level | Notes | Code |\n|---|---|---|---|---|")
         base = f"src/{folder}/{stem(number, title)}"
         ext = "java" if language == "java" else "py"
+        if (ROOT / f"{base}.md").exists():  # a lesson may use the other language, for example JDBC
+            ext = "java" if (ROOT / f"{base}.java").exists() else "py"
         written = (ROOT / f"{base}.md").exists()
         done += written
         links = f"[md]({base}.md) | [{ext}]({base}.{ext})" if written else " | "
