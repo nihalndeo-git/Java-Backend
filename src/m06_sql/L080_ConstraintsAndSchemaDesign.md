@@ -33,7 +33,37 @@ Two requests both find no row and both insert. A unique constraint decides; the 
 
 **Expand, migrate, contract:** add the new column (nullable), write both, backfill in small batches, switch reads, only then remove the old one. Old and new code run side by side during a deploy.
 
-## 6. Cheat-sheet
+## 6. In real backend work
+
+Spring turns a violation into `DataIntegrityViolationException`: map known constraint names to clear API errors (`409`). Keep schema changes in Flyway or Liquibase, not in Hibernate's `ddl-auto`.
+
+---
+
+## 7. Traps
+
+| Trap | Effect |
+|---|---|
+| Uniqueness checked only in code | duplicates under concurrency |
+| Floating point for money | cents drift |
+| Local time without zone | ambiguous at daylight-saving changes |
+| Adding a validating constraint on a huge table in one go | long lock |
+
+---
+
+## 8. Interview questions
+
+**Q1. Are constraints slow?**
+They cost a little on writes and prevent expensive repairs.
+
+**Q2. Enum in the database?**
+A `CHECK` or a lookup table; lookup tables are easier to extend.
+
+**Q3. How do you add `NOT NULL` safely?**
+Add nullable, backfill in batches, then add the constraint in a way your database can validate without a long lock.
+
+---
+
+## 9. Cheat-sheet
 
 > - The database is the last line of defence
 > - Unique constraint instead of check-then-insert
@@ -41,7 +71,7 @@ Two requests both find no row and both insert. A unique constraint decides; the 
 > - Expand → migrate → contract
 > - **#1 trap:** renaming a column in one step
 
-## 7. Try it yourself
+## 10. Try it yourself
 
 1. Allow only one `active` plan per user, any number of cancelled ones.
 2. Sum 0.1 ten times as floats and as integers.

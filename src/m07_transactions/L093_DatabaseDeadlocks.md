@@ -31,13 +31,43 @@ And always **retry** the whole transaction, a few times with backoff.
 
 The database logs the two statements (`SHOW ENGINE INNODB STATUS`, PostgreSQL log). Read which order each took.
 
-## 5. Cheat-sheet
+## 5. In real backend work
+
+The error arrives as `CannotAcquireLockException` or similar in Spring (PostgreSQL SQLState `40P01`, MySQL error 1213). Retry around the transaction boundary, not inside it.
+
+---
+
+## 6. Traps
+
+| Trap | Effect |
+|---|---|
+| Updating rows in request order | two requests, opposite order |
+| Foreign key checks locking parent rows | surprising cycles |
+| Retry inside the same broken transaction | every statement fails |
+| Infinite retry | amplifies the overload |
+
+---
+
+## 7. Interview questions
+
+**Q1. The four conditions for deadlock?**
+Mutual exclusion, hold and wait, no preemption, circular wait. Lock ordering removes the last.
+
+**Q2. Deadlock against lock wait?**
+A wait ends when the holder commits; a deadlock never ends by itself.
+
+**Q3. How would you reproduce one?**
+Two sessions, each updating the two rows in opposite order with a pause between.
+
+---
+
+## 8. Cheat-sheet
 
 > - Cycle of waiting → database kills one
 > - Consistent order + retry
 > - **#1 trap:** retrying only the last statement
 
-## 6. Try it yourself
+## 9. Try it yourself
 
 1. Add a third transaction to the cycle.
 2. Is a lock timeout the same as deadlock detection?

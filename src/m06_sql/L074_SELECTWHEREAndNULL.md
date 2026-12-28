@@ -40,14 +40,44 @@ This is why `WHERE` cannot use a column alias made in `SELECT` (standard SQL), a
 - Always `ORDER BY` with `LIMIT`, and add a unique column to break ties.
 - Pass values as **parameters**, never by string concatenation (SQL injection).
 
-## 6. Cheat-sheet
+## 6. In real backend work
+
+JPA translates methods such as `findByCity(null)` in its own way: write `...IsNull` explicitly when you mean it. Optional search filters are built with the Criteria API or a query builder, never by concatenating input.
+
+---
+
+## 7. Traps
+
+| Trap | Effect |
+|---|---|
+| `col = NULL` | silently no rows |
+| `NOT IN (subquery)` that can return null | empty result |
+| `LIMIT` without a total order | pages change between runs |
+| Function on an indexed column in `WHERE` | index unused |
+
+---
+
+## 8. Interview questions
+
+**Q1. `COUNT(*)`, `COUNT(1)`, `COUNT(col)`?**
+The first two count rows; the last counts non-null values.
+
+**Q2. How do nulls sort?**
+It differs between databases: say `NULLS FIRST` or `LAST` where supported.
+
+**Q3. What does `COALESCE` do?**
+Returns its first non-null argument.
+
+---
+
+## 9. Cheat-sheet
 
 > - NULL = unknown · `IS NULL`
 > - `WHERE` keeps only true
 > - `NOT IN` with a null returns nothing → use `NOT EXISTS`
 > - **#1 trap:** `<> 'x'` silently dropping nulls
 
-## 7. Try it yourself
+## 10. Try it yourself
 
 1. List everyone not in Pune, including unknown cities.
 2. Why does `AVG(score)` differ from `SUM(score) / COUNT(*)` here?

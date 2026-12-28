@@ -31,13 +31,43 @@ Replicas · point-in-time recovery · change data capture.
 
 A **checkpoint** records that pages up to a point are safely written, so recovery does not replay everything.
 
-## 5. Cheat-sheet
+## 5. In real backend work
+
+PostgreSQL calls it WAL, InnoDB the redo log (MySQL also writes a binary log for replication). `synchronous_commit` and `innodb_flush_log_at_trx_commit` trade durability for speed: know what your setting can lose.
+
+---
+
+## 6. Traps
+
+| Trap | Effect |
+|---|---|
+| Storage that acknowledges writes before they are safe | committed data lost on power failure |
+| A full log disk | the database stops accepting writes |
+| A stalled replication slot | log files pile up |
+| Treating the log as a backup | you also need base backups |
+
+---
+
+## 7. Interview questions
+
+**Q1. Why not just write the data pages at commit?**
+Many scattered writes against one sequential append.
+
+**Q2. Point-in-time recovery?**
+Restore a base backup, then replay the log up to the chosen moment.
+
+**Q3. Change data capture?**
+Reading the log to publish every change to other systems.
+
+---
+
+## 8. Cheat-sheet
 
 > - Log first, pages later
 > - Committed = commit record on disk
 > - **#1 trap:** turning off flushing for speed and keeping the durability promise
 
-## 6. Try it yourself
+## 9. Try it yourself
 
 1. Lose the flush: which transaction disappears?
 2. Why must redo be safe to run twice?

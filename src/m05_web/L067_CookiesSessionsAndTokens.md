@@ -65,14 +65,44 @@ The usual compromise: **short access token** (minutes) plus a **refresh token** 
 - **"Sessions with many servers?"** Shared store (Redis) or stateless tokens. Sticky routing alone loses sessions when a server dies.
 - **"How do you log out with JWT?"** You cannot recall it: short lifetime, plus a deny list for urgent cases, which brings state back.
 
-## 7. Cheat-sheet
+## 7. In real backend work
+
+In Spring Security the session id travels in `JSESSIONID`; a stateless API instead reads `Authorization: Bearer <token>` in a filter. With several instances, Spring Session keeps sessions in Redis. Issue a **new session id at login**, so an id planted before login is useless (session fixation).
+
+---
+
+## 8. Traps
+
+| Trap | Effect |
+|---|---|
+| Accepting `alg: none` or letting the token pick the algorithm | forged tokens |
+| Long-lived access tokens | a stolen one works for weeks |
+| Tokens in URLs | they end up in logs and history |
+| `SameSite=None` without `Secure` | the browser rejects the cookie |
+
+---
+
+## 9. Interview questions
+
+**Q1. What is the difference between XSS and CSRF here?**
+XSS runs the attacker's script inside your page; CSRF makes the victim's browser send a request from another site. `HttpOnly` limits what XSS can steal, `SameSite` and CSRF tokens stop CSRF.
+
+**Q2. Why is HMAC enough in one service but not across many?**
+With HMAC every verifier holds the signing key and could create tokens. With RSA or ECDSA, others get only the public key.
+
+**Q3. How do refresh tokens stay safe?**
+Stored server-side, rotated on each use; reuse of an old one revokes the whole chain.
+
+---
+
+## 10. Cheat-sheet
 
 > - Cookie = carrier · session = state on the server · token = state in the client
 > - `HttpOnly; Secure; SameSite`
 > - Signed ≠ secret
 > - **#1 trap:** decoding a JWT and trusting it without verifying
 
-## 8. Try it yourself
+## 11. Try it yourself
 
 1. Change one letter of the payload and verify. Which line rejects it?
 2. Why compare signatures with `MessageDigest.isEqual`?

@@ -50,14 +50,44 @@ data: {"symbol":"X","value":10}
 | Deploys cut everyone off at once | drain gradually; reconnect with **backoff and jitter** |
 | Missed messages while disconnected | sequence ids and replay |
 
-## 6. Cheat-sheet
+## 6. In real backend work
+
+In Spring: `SseEmitter` for server-sent events, `@MessageMapping` or a `WebSocketHandler` for WebSockets, `DeferredResult` for long polling. Behind nginx, turn response buffering off for SSE and raise the idle timeout, or events arrive late in one lump.
+
+---
+
+## 7. Traps
+
+| Trap | Effect |
+|---|---|
+| Keeping connections in one instance's memory | a message produced elsewhere never arrives |
+| No heartbeat | dead connections stay open |
+| No authentication refresh | a socket outlives the user's permission |
+| Unbounded send buffer for a slow client | memory grows until the crash |
+
+---
+
+## 8. Interview questions
+
+**Q1. How does a WebSocket start?**
+As an HTTP request with `Upgrade: websocket`; the server answers `101 Switching Protocols`, then both send frames on the same TCP connection.
+
+**Q2. How do you push to a user connected to another server?**
+A pub/sub channel (Redis, Kafka): every server subscribes for its connected users.
+
+**Q3. Why SSE for LLM answers?**
+One direction, plain HTTP, works through proxies, and tokens arrive as they are produced.
+
+---
+
+## 9. Cheat-sheet
 
 > - Simplest that meets the delay: polling → SSE → WebSocket
 > - One way → SSE · two way → WebSocket
 > - Ids for replay, heartbeats, jittered reconnect
 > - **#1 trap:** WebSocket for a page that updates once a minute
 
-## 7. Try it yourself
+## 10. Try it yourself
 
 1. Halve the polling interval. Recompute requests and delay.
 2. Reconnect with `Last-Event-ID: 1`. What arrives?

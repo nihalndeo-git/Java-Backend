@@ -35,14 +35,44 @@ Each step is deployable and reversible on its own.
 
 Some changes rewrite or lock the whole table. In PostgreSQL use `CREATE INDEX CONCURRENTLY`; set a `lock_timeout` so a waiting `ALTER` does not queue everyone behind it. Behaviour differs by database and version: check the documentation and rehearse on a copy of production size.
 
-## 5. Cheat-sheet
+## 5. In real backend work
+
+Flyway runs `V12__add_full_name.sql` at start-up or, safer for big changes, as a separate deploy step. Backfills of millions of rows run as a job with pauses, watched for replication lag.
+
+---
+
+## 6. Traps
+
+| Trap | Effect |
+|---|---|
+| Editing an applied migration | checksum failure on the next start |
+| One huge `UPDATE` | long locks, bloated log, replica lag |
+| Dropping a column the old version still reads | errors during the rollout |
+| Untested rollback | stuck half way |
+
+---
+
+## 7. Interview questions
+
+**Q1. Can you roll back a migration?**
+Forward-fix is usual; keep every step compatible so that the **code** can be rolled back.
+
+**Q2. Which changes are safe?**
+Adding a nullable column or a table; an index built without blocking writes.
+
+**Q3. Who runs migrations with 20 instances?**
+One, guarded by the tool's lock or by the pipeline.
+
+---
+
+## 8. Cheat-sheet
 
 > - Forward-only, numbered scripts
 > - Backward compatible at every step
 > - Backfill in small batches
 > - **#1 trap:** `ALTER TABLE ... RENAME` in the same release as the code
 
-## 6. Try it yourself
+## 9. Try it yourself
 
 1. Why batches of 1,000 and not one `UPDATE`?
 2. Add a `NOT NULL` column safely.

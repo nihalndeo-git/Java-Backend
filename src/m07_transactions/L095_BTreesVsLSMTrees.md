@@ -28,13 +28,43 @@ Rule of thumb: LSM for heavy write rates, B-tree for read-heavy and mixed transa
 
 A **tombstone** is written; the space is freed at compaction.
 
-## 4. Cheat-sheet
+## 4. In real backend work
+
+You rarely implement either, but the choice shows up as behaviour: LSM stores need disk headroom for compaction, and reads of old or missing keys lean on Bloom filters.
+
+---
+
+## 5. Traps
+
+| Trap | Effect |
+|---|---|
+| Compaction falling behind writes | reads slow down, disk fills |
+| Many tombstones in a range | slow range reads |
+| Random keys in a clustered B-tree | page splits |
+| Comparing engines with a tiny dataset | everything fits in memory |
+
+---
+
+## 6. Interview questions
+
+**Q1. What is write amplification?**
+Bytes written to disk per byte the application wrote.
+
+**Q2. Why are SSTables immutable?**
+Sequential writing, no in-place update, safe concurrent reads.
+
+**Q3. Where does a write go first in an LSM?**
+The log for durability, then the memtable.
+
+---
+
+## 7. Cheat-sheet
 
 > - B-tree: in place, predictable reads
 > - LSM: sequential writes, compaction later
 > - **#1 trap:** forgetting that compaction competes for disk
 
-## 5. Try it yourself
+## 8. Try it yourself
 
 1. Never compact: how does read cost grow?
 2. Add a Bloom filter per file.

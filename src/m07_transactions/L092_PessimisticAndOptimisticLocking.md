@@ -25,14 +25,44 @@ Across a user's think time (open a form, save minutes later) only optimistic wor
 
 `SKIP LOCKED` lets several workers take different rows from a queue table.
 
-## 3. Cheat-sheet
+## 3. In real backend work
+
+JPA: a `@Version` field gives optimistic locking and throws `OptimisticLockException`; `@Lock(LockModeType.PESSIMISTIC_WRITE)` issues `FOR UPDATE`. Turn the conflict into `409` or `412` for clients.
+
+---
+
+## 4. Traps
+
+| Trap | Effect |
+|---|---|
+| `FOR UPDATE` outside a transaction | the lock ends at once |
+| Locking with no index on the condition | many more rows locked |
+| Retrying with the stale object | fails for ever: re-read first |
+| Version column not updated by a bulk query | lost protection |
+
+---
+
+## 5. Interview questions
+
+**Q1. Is optimistic locking a lock?**
+No lock is held while working; the check happens in the write.
+
+**Q2. Which for seat booking?**
+A conditional update that sets a hold with expiry.
+
+**Q3. Distributed lock instead?**
+Only when no single database row can decide, and then with fencing tokens.
+
+---
+
+## 6. Cheat-sheet
 
 > - Rare conflicts → version column
 > - Frequent, short → row lock
 > - Always check the affected row count
 > - **#1 trap:** ignoring "0 rows updated"
 
-## 4. Try it yourself
+## 7. Try it yourself
 
 1. Remove the retry loop: how many increments succeed?
 2. When would retrying be wrong? *(When a person must decide what to keep.)*

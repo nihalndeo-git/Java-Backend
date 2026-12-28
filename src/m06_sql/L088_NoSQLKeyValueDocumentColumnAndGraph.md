@@ -34,13 +34,43 @@ Start relational unless you can name the pattern it cannot serve: write rate bey
 - **"Does NoSQL mean no transactions?"** No. Many offer them, often with a narrower scope.
 - **"Schema-less?"** The schema moves into your code; old documents still exist.
 
-## 6. Cheat-sheet
+## 6. In real backend work
+
+Common mix: PostgreSQL as source of truth, Redis for cache and counters, a search engine for text. Each extra store needs a way to stay in step (outbox or change data capture) and someone to operate it.
+
+---
+
+## 7. Traps
+
+| Trap | Effect |
+|---|---|
+| Unbounded arrays inside a document | documents outgrow limits and slow down |
+| Wide-column table without the query in mind | full cluster scans |
+| Treating Redis as durable without configuring it | data lost on restart |
+| Two stores written directly by the app | they drift apart |
+
+---
+
+## 8. Interview questions
+
+**Q1. CAP in one line?**
+During a network partition, choose between refusing some requests and answering with possibly stale data.
+
+**Q2. When would you embed?**
+Read together, bounded in size, owned by the parent.
+
+**Q3. Why is DynamoDB design hard to change?**
+The keys are chosen for known queries; a new query may need a new index or table.
+
+---
+
+## 9. Cheat-sheet
 
 > - Pick by access pattern
 > - Embed what is read together, reference what changes independently
 > - **#1 trap:** choosing for "scale" with a thousand users
 
-## 7. Try it yourself
+## 10. Try it yourself
 
 1. Model a blog post with comments both ways.
 2. Which family for "friends of friends who like jazz"?

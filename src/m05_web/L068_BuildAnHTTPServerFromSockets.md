@@ -60,14 +60,44 @@ If `accept` and handling share one thread, one slow client blocks everybody. Han
 - **"What is the backlog?"** Connections the kernel has completed but `accept` has not taken yet. When full, new ones are dropped or refused.
 - **"How many connections can one port take?"** A connection is identified by both addresses and ports, so one listening port serves very many; the limits are memory and file descriptors.
 
-## 7. Cheat-sheet
+## 7. In real backend work
+
+Tomcat runs this loop with acceptor and poller threads and a worker pool (200 by default in Spring Boot), or virtual threads with `spring.threads.virtual.enabled=true`. Limits on header size and body size, and connection timeouts, are settings you should know exist.
+
+---
+
+## 8. Traps
+
+| Trap | Effect |
+|---|---|
+| `Content-Length` counted in characters | truncated or hanging responses with non-ASCII text |
+| Reading to end of stream on keep-alive | blocks for ever: the client has not closed |
+| No size limit | one client can exhaust memory |
+| Both `Content-Length` and chunked accepted loosely | request smuggling |
+
+---
+
+## 9. Interview questions
+
+**Q1. What happens between typing `accept()` and a controller method?**
+Parse request line and headers, choose the handler by path and method, run filters, convert the body, call the method, write status, headers and body.
+
+**Q2. What is chunked encoding?**
+The body is sent in pieces, each prefixed by its size, ending with a zero-size chunk. Used when the length is not known at the start.
+
+**Q3. Thread per request or event loop for this server?**
+Thread per request is simpler; with virtual threads it also scales to many waiting connections.
+
+---
+
+## 10. Cheat-sheet
 
 > - listen → accept → read → write
 > - Headers end at an empty line; body by `Content-Length`
 > - Virtual thread per connection
 > - **#1 trap:** assuming one `read` returns the whole request
 
-## 8. Try it yourself
+## 11. Try it yourself
 
 1. Add `/time`.
 2. Handle connections on the accepting thread and see the slow-client check fail.

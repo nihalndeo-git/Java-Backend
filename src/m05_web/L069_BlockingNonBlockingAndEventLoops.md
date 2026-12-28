@@ -54,14 +54,44 @@ Virtual threads do not create capacity downstream: 10,000 of them still share 20
 - **"Non-blocking against asynchronous?"** Non-blocking: the call returns at once, possibly with nothing. Asynchronous: you are told when the result is complete.
 - **"Why can one thread serve 10,000 connections?"** Because they are almost all idle at any moment.
 
-## 6. Cheat-sheet
+## 6. In real backend work
+
+Spring MVC is thread per request; Spring WebFlux runs on Netty event loops. In WebFlux a JDBC call must go to a separate scheduler (or use a reactive driver), or it stalls the loop. Linux implements `select` for Java with `epoll`.
+
+---
+
+## 7. Traps
+
+| Trap | Effect |
+|---|---|
+| Blocking call on the loop | every connection on it freezes |
+| Assuming `write` sends everything | lost data under load |
+| Adding reactive code for a low-traffic service | complexity with no gain |
+| Unbounded virtual threads calling one database | the pool queue explodes |
+
+---
+
+## 8. Interview questions
+
+**Q1. What does `epoll` give over checking every socket?**
+The kernel returns only the ready ones, so cost grows with activity, not with the number of connections.
+
+**Q2. What is backpressure?**
+The consumer tells the producer to slow down, instead of buffering without limit. TCP does it with its window; reactive libraries with demand.
+
+**Q3. When do virtual threads not help?**
+CPU-bound work, or when the limit is downstream capacity.
+
+---
+
+## 9. Cheat-sheet
 
 > - Waiting is the cost, not computing
 > - Event loop: never block it
 > - Virtual threads: blocking style, cheap waiting
 > - **#1 trap:** a blocking JDBC call on a reactive event loop
 
-## 7. Try it yourself
+## 10. Try it yourself
 
 1. Add `Thread.sleep(200)` inside the read branch. What happens to the total time?
 2. Why can a `write` accept only part of the buffer?

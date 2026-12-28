@@ -40,14 +40,44 @@ Count **all instances**: 20 pods × pool 30 = 600 connections, more than many da
 
 A connection held during a remote HTTP call · a long transaction · a leak on an error path · a slow query after data grew.
 
-## 6. Cheat-sheet
+## 6. In real backend work
+
+HikariCP is the Spring Boot default (maximum pool size 10, acquire timeout 30 s unless changed). Watch active, idle and **pending** connections; pending above zero for long means hold times or size are wrong.
+
+---
+
+## 7. Traps
+
+| Trap | Effect |
+|---|---|
+| Remote call inside `@Transactional` | connections held while waiting |
+| A request that needs two connections at once | pool deadlock under load |
+| Open-session-in-view left on | connections held during response rendering |
+| Autoscaling instances without recounting | database refuses connections |
+
+---
+
+## 8. Interview questions
+
+**Q1. "Connection is not available, request timed out". What do you check?**
+Pool metrics, long transactions, slow queries, leaks; the pool size last.
+
+**Q2. Why can a smaller pool be faster?**
+Less contention inside the database for CPU, locks and disk.
+
+**Q3. What does a proxy pooler add?**
+Many client connections share few database ones, useful with many instances.
+
+---
+
+## 9. Cheat-sheet
 
 > - Small pool, short hold times
 > - Instances × pool ≤ database limit
 > - No network calls inside a transaction
 > - **#1 trap:** raising the pool size to cure slow queries
 
-## 7. Try it yourself
+## 10. Try it yourself
 
 1. Why does pool exhaustion look like a slow application everywhere?
 2. Compute the pool for 500 q/s at 40 ms.

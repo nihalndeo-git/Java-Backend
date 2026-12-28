@@ -44,14 +44,44 @@ Auto-commit is **on** by default: each statement is its own transaction.
 
 `addBatch()` / `executeBatch()` saves round trips. `setFetchSize(n)` streams a large result instead of loading it all (drivers have their own conditions for this).
 
-## 6. Cheat-sheet
+## 6. In real backend work
+
+You will mostly use `JdbcTemplate` / `JdbcClient` or JPA, which do the closing and translate errors. For bulk inserts turn on driver rewriting (`reWriteBatchedInserts` for PostgreSQL, `rewriteBatchedStatements` for MySQL) and measure.
+
+---
+
+## 7. Traps
+
+| Trap | Effect |
+|---|---|
+| `Statement` with concatenated input | injection |
+| Catching and ignoring `SQLException` | half-done work committed later |
+| Huge `IN` lists | parameter limits and poor plans |
+| Reading a million rows into a list | out of memory |
+
+---
+
+## 8. Interview questions
+
+**Q1. `Statement` against `PreparedStatement`?**
+The prepared one sends values separately from SQL and can reuse parsing.
+
+**Q2. What does `executeUpdate` return?**
+The number of affected rows: check it, for example with optimistic locking.
+
+**Q3. What is a SQLState?**
+A standard error code, such as class 23 for constraint violations; better to test than message text.
+
+---
+
+## 9. Cheat-sheet
 
 > - try-with-resources for connection, statement, result
 > - `?` for every value
 > - Auto-commit off for multi-step work
 > - **#1 trap:** leaking a connection on an exception path
 
-## 7. Try it yourself
+## 10. Try it yourself
 
 1. Sort by a column chosen by the user, safely.
 2. What does `rs.getInt` return for NULL? *(0: check `rs.wasNull()`.)*

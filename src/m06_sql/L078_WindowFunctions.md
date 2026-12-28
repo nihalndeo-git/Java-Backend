@@ -38,14 +38,44 @@ Also `LAG` / `LEAD` (previous and next row), `SUM() OVER` (running total), `AVG(
 
 Top N per group · newest row per key (`ROW_NUMBER ... DESC = 1`) · difference to the previous day · deduplication.
 
-## 6. Cheat-sheet
+## 6. In real backend work
+
+"Latest status per order" from an event table is the typical use: `ROW_NUMBER() OVER (PARTITION BY order_id ORDER BY at DESC)` and keep 1. An index on `(order_id, at DESC)` lets the database avoid a sort.
+
+---
+
+## 7. Traps
+
+| Trap | Effect |
+|---|---|
+| Window function in `WHERE` | not allowed |
+| `ROW_NUMBER` when ties should share | arbitrary winner |
+| `LAST_VALUE` with the default frame | returns the current row |
+| Partitioning a huge set without an index | large sorts |
+
+---
+
+## 8. Interview questions
+
+**Q1. Window function against `GROUP BY`?**
+`GROUP BY` returns one row per group; a window keeps every row and adds the figure.
+
+**Q2. Top 3 per department, with ties?**
+`DENSE_RANK() <= 3`.
+
+**Q3. Running total per account?**
+`SUM(amount) OVER (PARTITION BY account ORDER BY at ROWS UNBOUNDED PRECEDING)`.
+
+---
+
+## 9. Cheat-sheet
 
 > - PARTITION = per group, rows stay
 > - ROW_NUMBER / RANK / DENSE_RANK
 > - Filter outside
 > - **#1 trap:** running total with ties and the default frame
 
-## 7. Try it yourself
+## 10. Try it yourself
 
 1. Latest login per user.
 2. Difference of each day to the day before.

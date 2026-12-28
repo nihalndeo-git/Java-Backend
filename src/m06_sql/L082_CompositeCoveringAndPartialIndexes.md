@@ -37,14 +37,44 @@ Index only the rows you search for: `... WHERE status = 'open'`. Small, cheap to
 - **"Two single indexes or one composite?"** For `a = ? AND b = ?` the composite is far better; the database usually picks just one of two singles, or combines them at a cost.
 - **"Is `(a)` needed if `(a, b)` exists?"** Usually not.
 
-## 6. Cheat-sheet
+## 6. In real backend work
+
+A typical list endpoint, "a customer's orders, newest first", wants `(customer_id, created_at DESC, id)`: it filters, sorts and paginates from one index.
+
+---
+
+## 7. Traps
+
+| Trap | Effect |
+|---|---|
+| Separate indexes on each column | the composite case stays slow |
+| Range column before equality columns | most of the index is scanned |
+| Very wide covering indexes | large and costly to maintain |
+| Query condition that does not imply the partial index's | index ignored |
+
+---
+
+## 8. Interview questions
+
+**Q1. Order of `(status, customer_id)` if both are equality?**
+Either serves that query; choose the order that also serves other queries by their leftmost column.
+
+**Q2. What is an index-only scan?**
+All needed columns come from the index. PostgreSQL also needs the visibility map to be current.
+
+**Q3. Unique composite index?**
+Uniqueness of the combination, for example one rating per user per product.
+
+---
+
+## 9. Cheat-sheet
 
 > - Leftmost prefix · equality before range
 > - Covering = no table visit
 > - Partial = only the rows you care about
 > - **#1 trap:** range column first
 
-## 7. Try it yourself
+## 10. Try it yourself
 
 1. Put `created` first and read the plans.
 2. Make the last query covering.

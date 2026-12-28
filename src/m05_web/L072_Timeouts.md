@@ -47,7 +47,37 @@ The other side may have **done** the work. Retrying a payment blindly charges tw
 
 Java's `future.get(timeout)` stops **waiting**; the task runs on until you cancel it, and cancel only works if the code responds to interruption.
 
-## 6. Cheat-sheet
+## 6. In real backend work
+
+Set them on every client: `HttpClient.connectTimeout` plus `HttpRequest.timeout`; HikariCP `connectionTimeout`; a JDBC query or PostgreSQL `statement_timeout`; a `@Transactional(timeout = ...)`. Inner timeouts should be **shorter** than outer ones, so that the caller can still handle the failure.
+
+---
+
+## 7. Traps
+
+| Trap | Effect |
+|---|---|
+| Inner timeout longer than the outer | work continues for a caller that left |
+| Retrying without a budget | retry storm on a struggling service |
+| Swallowing `InterruptedException` | cancel no longer works |
+| One timeout for all endpoints | too long for fast ones, too short for reports |
+
+---
+
+## 8. Interview questions
+
+**Q1. The user's request timed out but the order exists. Why?**
+The server finished after the client gave up. Make the create idempotent with a key, so the retry returns the same order.
+
+**Q2. What is a circuit breaker?**
+After many failures it stops calling for a while and fails fast, then lets a few trial calls through.
+
+**Q3. Why jitter?**
+Without it, all clients that failed together retry together.
+
+---
+
+## 9. Cheat-sheet
 
 > - Every remote call has a connect and a total timeout
 > - Value from the latency distribution
@@ -55,7 +85,7 @@ Java's `future.get(timeout)` stops **waiting**; the task runs on until you cance
 > - Timeout ≠ it did not happen
 > - **#1 trap:** default settings
 
-## 7. Try it yourself
+## 10. Try it yourself
 
 1. Remove `cancel(true)`. Which check fails?
 2. Three layers each retry three times. How many calls reach the bottom? *(27.)*

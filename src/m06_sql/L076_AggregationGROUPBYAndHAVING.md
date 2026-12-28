@@ -40,14 +40,44 @@ Duplicates: `GROUP BY email HAVING COUNT(*) > 1`. Nulls form one group of their 
 
 `SELECT MAX(salary) FROM emp WHERE salary < (SELECT MAX(salary) FROM emp)`. It returns `NULL` when there is no second value, and ties on the top do not fool it.
 
-## 6. Cheat-sheet
+## 6. In real backend work
+
+Dashboards over large tables do not aggregate raw rows on every request: they keep summary tables or materialised views, refreshed on a schedule, and show how fresh the data is.
+
+---
+
+## 7. Traps
+
+| Trap | Effect |
+|---|---|
+| Selecting an ungrouped column | error, or an arbitrary value |
+| `HAVING` for a row filter | works, but aggregates rows it will discard |
+| Integer division in averages | truncated results |
+| `AVG` of averages | wrong unless the groups are equal |
+
+---
+
+## 8. Interview questions
+
+**Q1. Can `WHERE` use `COUNT`?**
+No: groups do not exist yet. Use `HAVING`.
+
+**Q2. Second highest salary with ties?**
+`DENSE_RANK() = 2`, or the `MAX` below `MAX` form.
+
+**Q3. What does `COUNT(DISTINCT x)` cost?**
+It must remember the values seen; on large data use an approximate count if the database offers one.
+
+---
+
+## 9. Cheat-sheet
 
 > - Selected → grouped or aggregated
 > - WHERE rows · HAVING groups
 > - Conditional counts with CASE
 > - **#1 trap:** `COUNT(*)` after a LEFT JOIN counts 1 for "none"
 
-## 7. Try it yourself
+## 10. Try it yourself
 
 1. Revenue per city, only cities above 100.
 2. Find duplicate e-mails.

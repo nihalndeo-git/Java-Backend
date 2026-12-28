@@ -57,14 +57,44 @@ Deploys need **draining**: stop new requests, let running ones finish, then stop
 - **"Is the load balancer not a single point of failure?"** Run two or more, with a floating address or DNS.
 - **"Sticky sessions?"** They work, but a dead server loses them and load skews. Keep state outside (lesson 67).
 
-## 7. Cheat-sheet
+## 7. In real backend work
+
+Typical chain: DNS → cloud L4 balancer → nginx, Envoy or a Kubernetes Ingress (L7) → pods. In Kubernetes the readiness probe decides whether a pod receives traffic and the liveness probe whether it is restarted. Spring Boot exposes both through Actuator, and `server.shutdown=graceful` drains requests.
+
+---
+
+## 8. Traps
+
+| Trap | Effect |
+|---|---|
+| Liveness probe that checks the database | a database blip restarts every pod |
+| No draining on deploy | users see 502 |
+| Retries at the balancer for POST | duplicated actions |
+| Long-lived connections (HTTP/2, gRPC) behind L4 | all requests stick to one backend |
+
+---
+
+## 9. Interview questions
+
+**Q1. 502 against 504?**
+502: the backend answered badly or refused. 504: it did not answer in time.
+
+**Q2. How does the balancer itself scale?**
+Several instances behind DNS or anycast, with a floating address for failover.
+
+**Q3. Where do you terminate TLS?**
+Usually at the L7 proxy, which can then route by path; re-encrypt to the backends if the network is not trusted.
+
+---
+
+## 10. Cheat-sheet
 
 > - L4 forwards, L7 understands
 > - Round robin · least connections · two choices · hash
 > - Shallow health checks, drain on deploy
 > - **#1 trap:** trusting `X-Forwarded-For` from anyone
 
-## 8. Try it yourself
+## 11. Try it yourself
 
 1. Make one server ten times slower. Compare the two algorithms.
 2. Add "two random choices".

@@ -28,14 +28,44 @@ Pick what most queries filter by, with many distinct values and even load: `tena
 
 Indexes, query fixes, caching, a bigger machine, read replicas, and partitioning within one database. Sharding is hard to undo.
 
-## 5. Cheat-sheet
+## 5. In real backend work
+
+Start with declarative partitioning by date to drop old data cheaply. Note that in PostgreSQL a unique constraint on a partitioned table must include the partition key. For sharding, tools such as Vitess or Citus route queries so the application need not.
+
+---
+
+## 6. Traps
+
+| Trap | Effect |
+|---|---|
+| Auto-increment ids on each shard | duplicates |
+| Query without the shard key | fans out to all |
+| One tenant far larger than others | hot shard |
+| Resharding left unplanned | painful migration under load |
+
+---
+
+## 7. Interview questions
+
+**Q1. Partitioning against sharding?**
+Partitions live in one database server; shards are on different ones.
+
+**Q2. How do you reshard without downtime?**
+Many logical shards from the start, move some to new machines: copy, follow changes, switch.
+
+**Q3. Cross-shard reporting?**
+Feed an analytics store and query that.
+
+---
+
+## 8. Cheat-sheet
 
 > - Key decides everything
 > - Range: scans, hot end · hash: even, no ranges
 > - Avoid cross-shard work
 > - **#1 trap:** sharding by timestamp for a write-heavy table
 
-## 6. Try it yourself
+## 9. Try it yourself
 
 1. Add a fifth shard with `hash % n`: how many rows move?
 2. How do you split one huge tenant?
