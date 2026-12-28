@@ -22,7 +22,7 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 4. Answer the interview questions before reading the answers. Do the exercises.
 5. Next day, reread only the cheat-sheet.
 
-## Progress: 105 / 228 written
+## Progress: 111 / 228 written
 
 ## Java Core for Backend
 
@@ -167,12 +167,12 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 | ✅ 102 | REST Controllers | basic | [md](src/m08_spring/L102_RESTControllers.md) | [java](src/m08_spring/L102_RESTControllers.java) |
 | ✅ 103 | Request Lifecycle: Filters, Interceptors, DispatcherServlet | core | [md](src/m08_spring/L103_RequestLifecycleFiltersInterceptorsDispatcherServlet.md) | [java](src/m08_spring/L103_RequestLifecycleFiltersInterceptorsDispatcherServlet.java) |
 | ✅ 104 | Validation | basic | [md](src/m08_spring/L104_Validation.md) | [java](src/m08_spring/L104_Validation.java) |
-| 105 | Global Error Handling | core |  |  |
-| 106 | AOP and Proxies | advanced |  |  |
-| 107 | @Transactional Deep Dive | advanced |  |  |
-| 108 | Scheduling and Async | core |  |  |
-| 109 | Actuator | core |  |  |
-| 110 | Testing Spring Applications | core |  |  |
+| ✅ 105 | Global Error Handling | core | [md](src/m08_spring/L105_GlobalErrorHandling.md) | [java](src/m08_spring/L105_GlobalErrorHandling.java) |
+| ✅ 106 | AOP and Proxies | advanced | [md](src/m08_spring/L106_AOPAndProxies.md) | [java](src/m08_spring/L106_AOPAndProxies.java) |
+| ✅ 107 | @Transactional Deep Dive | advanced | [md](src/m08_spring/L107_TransactionalDeepDive.md) | [java](src/m08_spring/L107_TransactionalDeepDive.java) |
+| ✅ 108 | Scheduling and Async | core | [md](src/m08_spring/L108_SchedulingAndAsync.md) | [java](src/m08_spring/L108_SchedulingAndAsync.java) |
+| ✅ 109 | Actuator | core | [md](src/m08_spring/L109_Actuator.md) | [java](src/m08_spring/L109_Actuator.java) |
+| ✅ 110 | Testing Spring Applications | core | [md](src/m08_spring/L110_TestingSpringApplications.md) | [java](src/m08_spring/L110_TestingSpringApplications.java) |
 
 ## JPA and Hibernate
 
