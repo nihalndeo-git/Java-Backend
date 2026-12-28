@@ -22,7 +22,7 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 4. Answer the interview questions before reading the answers. Do the exercises.
 5. Next day, reread only the cheat-sheet.
 
-## Progress: 111 / 228 written
+## Progress: 119 / 228 written
 
 ## Java Core for Backend
 
@@ -178,14 +178,14 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 
 | # | Lesson | Level | Notes | Code |
 |---|---|---|---|---|
-| 111 | Entities and the Persistence Context | core |  |  |
-| 112 | Relationships | core |  |  |
-| 113 | Lazy Loading and the N+1 Problem | advanced |  |  |
-| 114 | Fetch Strategies and Projections | advanced |  |  |
-| 115 | Spring Data Repositories | core |  |  |
-| 116 | Locking and Versioning in JPA | core |  |  |
-| 117 | Batching and Performance | advanced |  |  |
-| 118 | When to Skip the ORM | core |  |  |
+| ✅ 111 | Entities and the Persistence Context | core | [md](src/m09_persistence/L111_EntitiesAndThePersistenceContext.md) | [java](src/m09_persistence/L111_EntitiesAndThePersistenceContext.java) |
+| ✅ 112 | Relationships | core | [md](src/m09_persistence/L112_Relationships.md) | [java](src/m09_persistence/L112_Relationships.java) |
+| ✅ 113 | Lazy Loading and the N+1 Problem | advanced | [md](src/m09_persistence/L113_LazyLoadingAndTheN1Problem.md) | [java](src/m09_persistence/L113_LazyLoadingAndTheN1Problem.java) |
+| ✅ 114 | Fetch Strategies and Projections | advanced | [md](src/m09_persistence/L114_FetchStrategiesAndProjections.md) | [java](src/m09_persistence/L114_FetchStrategiesAndProjections.java) |
+| ✅ 115 | Spring Data Repositories | core | [md](src/m09_persistence/L115_SpringDataRepositories.md) | [java](src/m09_persistence/L115_SpringDataRepositories.java) |
+| ✅ 116 | Locking and Versioning in JPA | core | [md](src/m09_persistence/L116_LockingAndVersioningInJPA.md) | [java](src/m09_persistence/L116_LockingAndVersioningInJPA.java) |
+| ✅ 117 | Batching and Performance | advanced | [md](src/m09_persistence/L117_BatchingAndPerformance.md) | [java](src/m09_persistence/L117_BatchingAndPerformance.java) |
+| ✅ 118 | When to Skip the ORM | core | [md](src/m09_persistence/L118_WhenToSkipTheORM.md) | [java](src/m09_persistence/L118_WhenToSkipTheORM.java) |
 
 ## API Design and Security
 
