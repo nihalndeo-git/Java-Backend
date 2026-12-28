@@ -22,7 +22,7 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 4. Answer the interview questions before reading the answers. Do the exercises.
 5. Next day, reread only the cheat-sheet.
 
-## Progress: 98 / 228 written
+## Progress: 105 / 228 written
 
 ## Java Core for Backend
 
@@ -160,13 +160,13 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 
 | # | Lesson | Level | Notes | Code |
 |---|---|---|---|---|
-| 098 | Inversion of Control and the Container | core |  |  |
-| 099 | Bean Scopes and Lifecycle | core |  |  |
-| 100 | Auto-configuration and Starters | core |  |  |
-| 101 | Configuration and Profiles | basic |  |  |
-| 102 | REST Controllers | basic |  |  |
-| 103 | Request Lifecycle: Filters, Interceptors, DispatcherServlet | core |  |  |
-| 104 | Validation | basic |  |  |
+| ✅ 098 | Inversion of Control and the Container | core | [md](src/m08_spring/L098_InversionOfControlAndTheContainer.md) | [java](src/m08_spring/L098_InversionOfControlAndTheContainer.java) |
+| ✅ 099 | Bean Scopes and Lifecycle | core | [md](src/m08_spring/L099_BeanScopesAndLifecycle.md) | [java](src/m08_spring/L099_BeanScopesAndLifecycle.java) |
+| ✅ 100 | Auto-configuration and Starters | core | [md](src/m08_spring/L100_AutoConfigurationAndStarters.md) | [java](src/m08_spring/L100_AutoConfigurationAndStarters.java) |
+| ✅ 101 | Configuration and Profiles | basic | [md](src/m08_spring/L101_ConfigurationAndProfiles.md) | [java](src/m08_spring/L101_ConfigurationAndProfiles.java) |
+| ✅ 102 | REST Controllers | basic | [md](src/m08_spring/L102_RESTControllers.md) | [java](src/m08_spring/L102_RESTControllers.java) |
+| ✅ 103 | Request Lifecycle: Filters, Interceptors, DispatcherServlet | core | [md](src/m08_spring/L103_RequestLifecycleFiltersInterceptorsDispatcherServlet.md) | [java](src/m08_spring/L103_RequestLifecycleFiltersInterceptorsDispatcherServlet.java) |
+| ✅ 104 | Validation | basic | [md](src/m08_spring/L104_Validation.md) | [java](src/m08_spring/L104_Validation.java) |
 | 105 | Global Error Handling | core |  |  |
 | 106 | AOP and Proxies | advanced |  |  |
 | 107 | @Transactional Deep Dive | advanced |  |  |
