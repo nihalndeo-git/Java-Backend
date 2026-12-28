@@ -22,7 +22,7 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 4. Answer the interview questions before reading the answers. Do the exercises.
 5. Next day, reread only the cheat-sheet.
 
-## Progress: 73 / 228 written
+## Progress: 81 / 228 written
 
 ## Java Core for Backend
 
@@ -125,14 +125,14 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 
 | # | Lesson | Level | Notes | Code |
 |---|---|---|---|---|
-| 073 | The Relational Model and Keys | basic |  |  |
-| 074 | SELECT, WHERE and NULL | basic |  |  |
-| 075 | Joins | basic |  |  |
-| 076 | Aggregation, GROUP BY and HAVING | basic |  |  |
-| 077 | Subqueries and CTEs | core |  |  |
-| 078 | Window Functions | core |  |  |
-| 079 | Normalisation and Denormalisation | core |  |  |
-| 080 | Constraints and Schema Design | core |  |  |
+| ✅ 073 | The Relational Model and Keys | basic | [md](src/m06_sql/L073_TheRelationalModelAndKeys.md) | [py](src/m06_sql/L073_TheRelationalModelAndKeys.py) |
+| ✅ 074 | SELECT, WHERE and NULL | basic | [md](src/m06_sql/L074_SELECTWHEREAndNULL.md) | [py](src/m06_sql/L074_SELECTWHEREAndNULL.py) |
+| ✅ 075 | Joins | basic | [md](src/m06_sql/L075_Joins.md) | [py](src/m06_sql/L075_Joins.py) |
+| ✅ 076 | Aggregation, GROUP BY and HAVING | basic | [md](src/m06_sql/L076_AggregationGROUPBYAndHAVING.md) | [py](src/m06_sql/L076_AggregationGROUPBYAndHAVING.py) |
+| ✅ 077 | Subqueries and CTEs | core | [md](src/m06_sql/L077_SubqueriesAndCTEs.md) | [py](src/m06_sql/L077_SubqueriesAndCTEs.py) |
+| ✅ 078 | Window Functions | core | [md](src/m06_sql/L078_WindowFunctions.md) | [py](src/m06_sql/L078_WindowFunctions.py) |
+| ✅ 079 | Normalisation and Denormalisation | core | [md](src/m06_sql/L079_NormalisationAndDenormalisation.md) | [py](src/m06_sql/L079_NormalisationAndDenormalisation.py) |
+| ✅ 080 | Constraints and Schema Design | core | [md](src/m06_sql/L080_ConstraintsAndSchemaDesign.md) | [py](src/m06_sql/L080_ConstraintsAndSchemaDesign.py) |
 | 081 | B-Tree Indexes | core |  |  |
 | 082 | Composite, Covering and Partial Indexes | advanced |  |  |
 | 083 | Reading Query Plans | advanced |  |  |

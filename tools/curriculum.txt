@@ -81,7 +81,7 @@ Load Balancers and Reverse Proxies | c
 WebSockets, SSE and Polling | c
 Timeouts | c
 
-@ m06_sql | Databases and SQL | java
+@ m06_sql | Databases and SQL | python
 The Relational Model and Keys | b
 SELECT, WHERE and NULL | b
 Joins | b
