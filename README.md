@@ -22,7 +22,7 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 4. Answer the interview questions before reading the answers. Do the exercises.
 5. Next day, reread only the cheat-sheet.
 
-## Progress: 67 / 228 written
+## Progress: 73 / 228 written
 
 ## Java Core for Backend
 
@@ -114,12 +114,12 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 | ✅ 064 | TLS and HTTPS | core | [md](src/m05_web/L064_TLSAndHTTPS.md) | [java](src/m05_web/L064_TLSAndHTTPS.java) |
 | ✅ 065 | HTTP Methods, Status Codes and Headers | basic | [md](src/m05_web/L065_HTTPMethodsStatusCodesAndHeaders.md) | [java](src/m05_web/L065_HTTPMethodsStatusCodesAndHeaders.java) |
 | ✅ 066 | HTTP/1.1, HTTP/2 and HTTP/3 | core | [md](src/m05_web/L066_HTTP11HTTP2AndHTTP3.md) | [java](src/m05_web/L066_HTTP11HTTP2AndHTTP3.java) |
-| 067 | Cookies, Sessions and Tokens | core |  |  |
-| 068 | Build an HTTP Server From Sockets | core |  |  |
-| 069 | Blocking, Non-blocking and Event Loops | advanced |  |  |
-| 070 | Load Balancers and Reverse Proxies | core |  |  |
-| 071 | WebSockets, SSE and Polling | core |  |  |
-| 072 | Timeouts | core |  |  |
+| ✅ 067 | Cookies, Sessions and Tokens | core | [md](src/m05_web/L067_CookiesSessionsAndTokens.md) | [java](src/m05_web/L067_CookiesSessionsAndTokens.java) |
+| ✅ 068 | Build an HTTP Server From Sockets | core | [md](src/m05_web/L068_BuildAnHTTPServerFromSockets.md) | [java](src/m05_web/L068_BuildAnHTTPServerFromSockets.java) |
+| ✅ 069 | Blocking, Non-blocking and Event Loops | advanced | [md](src/m05_web/L069_BlockingNonBlockingAndEventLoops.md) | [java](src/m05_web/L069_BlockingNonBlockingAndEventLoops.java) |
+| ✅ 070 | Load Balancers and Reverse Proxies | core | [md](src/m05_web/L070_LoadBalancersAndReverseProxies.md) | [java](src/m05_web/L070_LoadBalancersAndReverseProxies.java) |
+| ✅ 071 | WebSockets, SSE and Polling | core | [md](src/m05_web/L071_WebSocketsSSEAndPolling.md) | [java](src/m05_web/L071_WebSocketsSSEAndPolling.java) |
+| ✅ 072 | Timeouts | core | [md](src/m05_web/L072_Timeouts.md) | [java](src/m05_web/L072_Timeouts.java) |
 
 ## Databases and SQL
 
