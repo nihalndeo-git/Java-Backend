@@ -22,7 +22,7 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 4. Answer the interview questions before reading the answers. Do the exercises.
 5. Next day, reread only the cheat-sheet.
 
-## Progress: 89 / 228 written
+## Progress: 98 / 228 written
 
 ## Java Core for Backend
 
@@ -146,15 +146,15 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 
 | # | Lesson | Level | Notes | Code |
 |---|---|---|---|---|
-| 089 | ACID | core |  |  |
-| 090 | Isolation Levels and Anomalies | advanced |  |  |
-| 091 | MVCC | advanced |  |  |
-| 092 | Pessimistic and Optimistic Locking | core |  |  |
-| 093 | Database Deadlocks | core |  |  |
-| 094 | Write-Ahead Logging and Durability | advanced |  |  |
-| 095 | B-Trees vs LSM Trees | advanced |  |  |
-| 096 | Replication | core |  |  |
-| 097 | Partitioning and Sharding | advanced |  |  |
+| ✅ 089 | ACID | core | [md](src/m07_transactions/L089_ACID.md) | [java](src/m07_transactions/L089_ACID.java) |
+| ✅ 090 | Isolation Levels and Anomalies | advanced | [md](src/m07_transactions/L090_IsolationLevelsAndAnomalies.md) | [java](src/m07_transactions/L090_IsolationLevelsAndAnomalies.java) |
+| ✅ 091 | MVCC | advanced | [md](src/m07_transactions/L091_MVCC.md) | [java](src/m07_transactions/L091_MVCC.java) |
+| ✅ 092 | Pessimistic and Optimistic Locking | core | [md](src/m07_transactions/L092_PessimisticAndOptimisticLocking.md) | [java](src/m07_transactions/L092_PessimisticAndOptimisticLocking.java) |
+| ✅ 093 | Database Deadlocks | core | [md](src/m07_transactions/L093_DatabaseDeadlocks.md) | [java](src/m07_transactions/L093_DatabaseDeadlocks.java) |
+| ✅ 094 | Write-Ahead Logging and Durability | advanced | [md](src/m07_transactions/L094_WriteAheadLoggingAndDurability.md) | [java](src/m07_transactions/L094_WriteAheadLoggingAndDurability.java) |
+| ✅ 095 | B-Trees vs LSM Trees | advanced | [md](src/m07_transactions/L095_BTreesVsLSMTrees.md) | [java](src/m07_transactions/L095_BTreesVsLSMTrees.java) |
+| ✅ 096 | Replication | core | [md](src/m07_transactions/L096_Replication.md) | [java](src/m07_transactions/L096_Replication.java) |
+| ✅ 097 | Partitioning and Sharding | advanced | [md](src/m07_transactions/L097_PartitioningAndSharding.md) | [java](src/m07_transactions/L097_PartitioningAndSharding.java) |
 
 ## Spring and Spring Boot
 
