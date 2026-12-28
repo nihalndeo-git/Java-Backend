@@ -49,6 +49,7 @@ public class L042_VirtualThreads {
             return null;
         };
         int cores = Runtime.getRuntime().availableProcessors();
+        timeMillis(Executors.newFixedThreadPool(cores), cores * 8, computes); // warm up first, or the JIT skews the result
         long platform = timeMillis(Executors.newFixedThreadPool(cores), cores * 8, computes);
         long many = timeMillis(Executors.newVirtualThreadPerTaskExecutor(), cores * 8, computes);
         System.out.println("computing: platform " + platform + " ms, virtual " + many + " ms");
