@@ -22,7 +22,7 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 4. Answer the interview questions before reading the answers. Do the exercises.
 5. Next day, reread only the cheat-sheet.
 
-## Progress: 203 / 228 written
+## Progress: 212 / 228 written
 
 ## Java Core for Backend
 
@@ -316,15 +316,15 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 
 | # | Lesson | Level | Notes | Code |
 |---|---|---|---|---|
-| 204 | Calling a Model API | basic |  |  |
-| 205 | Prompt Engineering | core |  |  |
-| 206 | Structured Output | core |  |  |
-| 207 | Streaming | core |  |  |
-| 208 | Tool Use | core |  |  |
-| 209 | Conversation State and Context Management | advanced |  |  |
-| 210 | Prompt Caching, Cost and Latency | core |  |  |
-| 211 | Errors, Retries and Rate Limits | core |  |  |
-| 212 | Prompt Injection and Safety | advanced |  |  |
+| ✅ 204 | Calling a Model API | basic | [md](src/m19_llm_apps/L204_CallingAModelAPI.md) | [py](src/m19_llm_apps/L204_CallingAModelAPI.py) |
+| ✅ 205 | Prompt Engineering | core | [md](src/m19_llm_apps/L205_PromptEngineering.md) | [py](src/m19_llm_apps/L205_PromptEngineering.py) |
+| ✅ 206 | Structured Output | core | [md](src/m19_llm_apps/L206_StructuredOutput.md) | [py](src/m19_llm_apps/L206_StructuredOutput.py) |
+| ✅ 207 | Streaming | core | [md](src/m19_llm_apps/L207_Streaming.md) | [py](src/m19_llm_apps/L207_Streaming.py) |
+| ✅ 208 | Tool Use | core | [md](src/m19_llm_apps/L208_ToolUse.md) | [py](src/m19_llm_apps/L208_ToolUse.py) |
+| ✅ 209 | Conversation State and Context Management | advanced | [md](src/m19_llm_apps/L209_ConversationStateAndContextManagement.md) | [py](src/m19_llm_apps/L209_ConversationStateAndContextManagement.py) |
+| ✅ 210 | Prompt Caching, Cost and Latency | core | [md](src/m19_llm_apps/L210_PromptCachingCostAndLatency.md) | [py](src/m19_llm_apps/L210_PromptCachingCostAndLatency.py) |
+| ✅ 211 | Errors, Retries and Rate Limits | core | [md](src/m19_llm_apps/L211_ErrorsRetriesAndRateLimits.md) | [py](src/m19_llm_apps/L211_ErrorsRetriesAndRateLimits.py) |
+| ✅ 212 | Prompt Injection and Safety | advanced | [md](src/m19_llm_apps/L212_PromptInjectionAndSafety.md) | [py](src/m19_llm_apps/L212_PromptInjectionAndSafety.py) |
 
 ## Retrieval and Agents
 
