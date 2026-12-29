@@ -22,7 +22,7 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 4. Answer the interview questions before reading the answers. Do the exercises.
 5. Next day, reread only the cheat-sheet.
 
-## Progress: 132 / 228 written
+## Progress: 141 / 228 written
 
 ## Java Core for Backend
 
@@ -209,15 +209,15 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 
 | # | Lesson | Level | Notes | Code |
 |---|---|---|---|---|
-| 132 | Caching Strategies | core |  |  |
-| 133 | Eviction Policies | core |  |  |
-| 134 | Invalidation and Consistency | advanced |  |  |
-| 135 | Cache Stampede, Penetration and Avalanche | advanced |  |  |
-| 136 | Redis Data Structures | core |  |  |
-| 137 | Redis Persistence and Replication | advanced |  |  |
-| 138 | Distributed Locks | advanced |  |  |
-| 139 | Distributed Rate Limiting | advanced |  |  |
-| 140 | CDNs | basic |  |  |
+| ✅ 132 | Caching Strategies | core | [md](src/m11_caching/L132_CachingStrategies.md) | [java](src/m11_caching/L132_CachingStrategies.java) |
+| ✅ 133 | Eviction Policies | core | [md](src/m11_caching/L133_EvictionPolicies.md) | [java](src/m11_caching/L133_EvictionPolicies.java) |
+| ✅ 134 | Invalidation and Consistency | advanced | [md](src/m11_caching/L134_InvalidationAndConsistency.md) | [java](src/m11_caching/L134_InvalidationAndConsistency.java) |
+| ✅ 135 | Cache Stampede, Penetration and Avalanche | advanced | [md](src/m11_caching/L135_CacheStampedePenetrationAndAvalanche.md) | [java](src/m11_caching/L135_CacheStampedePenetrationAndAvalanche.java) |
+| ✅ 136 | Redis Data Structures | core | [md](src/m11_caching/L136_RedisDataStructures.md) | [java](src/m11_caching/L136_RedisDataStructures.java) |
+| ✅ 137 | Redis Persistence and Replication | advanced | [md](src/m11_caching/L137_RedisPersistenceAndReplication.md) | [java](src/m11_caching/L137_RedisPersistenceAndReplication.java) |
+| ✅ 138 | Distributed Locks | advanced | [md](src/m11_caching/L138_DistributedLocks.md) | [java](src/m11_caching/L138_DistributedLocks.java) |
+| ✅ 139 | Distributed Rate Limiting | advanced | [md](src/m11_caching/L139_DistributedRateLimiting.md) | [java](src/m11_caching/L139_DistributedRateLimiting.java) |
+| ✅ 140 | CDNs | basic | [md](src/m11_caching/L140_CDNs.md) | [java](src/m11_caching/L140_CDNs.java) |
 
 ## Messaging and Async Processing
 
