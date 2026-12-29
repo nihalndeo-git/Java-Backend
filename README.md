@@ -22,7 +22,7 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 4. Answer the interview questions before reading the answers. Do the exercises.
 5. Next day, reread only the cheat-sheet.
 
-## Progress: 164 / 228 written
+## Progress: 175 / 228 written
 
 ## Java Core for Backend
 
@@ -256,17 +256,17 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 
 | # | Lesson | Level | Notes | Code |
 |---|---|---|---|---|
-| 164 | The Test Pyramid and Test Doubles | basic |  |  |
-| 165 | Testcontainers and Integration Tests | core |  |  |
-| 166 | Load Testing | core |  |  |
-| 167 | Git for Teams | basic |  |  |
-| 168 | Linux for Backend Engineers | basic |  |  |
-| 169 | Docker | core |  |  |
-| 170 | Kubernetes | advanced |  |  |
-| 171 | CI and CD | core |  |  |
-| 172 | Deployment Strategies | core |  |  |
-| 173 | Logs, Metrics and Traces | core |  |  |
-| 174 | SLOs, Alerting and Incidents | core |  |  |
+| ✅ 164 | The Test Pyramid and Test Doubles | basic | [md](src/m14_delivery/L164_TheTestPyramidAndTestDoubles.md) | [java](src/m14_delivery/L164_TheTestPyramidAndTestDoubles.java) |
+| ✅ 165 | Testcontainers and Integration Tests | core | [md](src/m14_delivery/L165_TestcontainersAndIntegrationTests.md) | [java](src/m14_delivery/L165_TestcontainersAndIntegrationTests.java) |
+| ✅ 166 | Load Testing | core | [md](src/m14_delivery/L166_LoadTesting.md) | [java](src/m14_delivery/L166_LoadTesting.java) |
+| ✅ 167 | Git for Teams | basic | [md](src/m14_delivery/L167_GitForTeams.md) | [java](src/m14_delivery/L167_GitForTeams.java) |
+| ✅ 168 | Linux for Backend Engineers | basic | [md](src/m14_delivery/L168_LinuxForBackendEngineers.md) | [java](src/m14_delivery/L168_LinuxForBackendEngineers.java) |
+| ✅ 169 | Docker | core | [md](src/m14_delivery/L169_Docker.md) | [java](src/m14_delivery/L169_Docker.java) |
+| ✅ 170 | Kubernetes | advanced | [md](src/m14_delivery/L170_Kubernetes.md) | [java](src/m14_delivery/L170_Kubernetes.java) |
+| ✅ 171 | CI and CD | core | [md](src/m14_delivery/L171_CIAndCD.md) | [java](src/m14_delivery/L171_CIAndCD.java) |
+| ✅ 172 | Deployment Strategies | core | [md](src/m14_delivery/L172_DeploymentStrategies.md) | [java](src/m14_delivery/L172_DeploymentStrategies.java) |
+| ✅ 173 | Logs, Metrics and Traces | core | [md](src/m14_delivery/L173_LogsMetricsAndTraces.md) | [java](src/m14_delivery/L173_LogsMetricsAndTraces.java) |
+| ✅ 174 | SLOs, Alerting and Incidents | core | [md](src/m14_delivery/L174_SLOsAlertingAndIncidents.md) | [java](src/m14_delivery/L174_SLOsAlertingAndIncidents.java) |
 
 ## Python for AI
 
