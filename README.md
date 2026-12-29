@@ -22,7 +22,7 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 4. Answer the interview questions before reading the answers. Do the exercises.
 5. Next day, reread only the cheat-sheet.
 
-## Progress: 151 / 228 written
+## Progress: 164 / 228 written
 
 ## Java Core for Backend
 
@@ -238,19 +238,19 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 
 | # | Lesson | Level | Notes | Code |
 |---|---|---|---|---|
-| 151 | Why Distributed Systems Are Hard | core |  |  |
-| 152 | CAP and PACELC | core |  |  |
-| 153 | Consistency Models | advanced |  |  |
-| 154 | Quorums | advanced |  |  |
-| 155 | Leader Election and Raft | advanced |  |  |
-| 156 | Clocks and Ordering | advanced |  |  |
-| 157 | Consistent Hashing | core |  |  |
-| 158 | Unique Id Generation | core |  |  |
-| 159 | Bloom Filters and Sketches | advanced |  |  |
-| 160 | Circuit Breakers and Bulkheads | core |  |  |
-| 161 | Service Discovery and API Gateways | core |  |  |
-| 162 | Monolith or Microservices | core |  |  |
-| 163 | Two-Phase Commit and Why to Avoid It | advanced |  |  |
+| ✅ 151 | Why Distributed Systems Are Hard | core | [md](src/m13_distributed/L151_WhyDistributedSystemsAreHard.md) | [java](src/m13_distributed/L151_WhyDistributedSystemsAreHard.java) |
+| ✅ 152 | CAP and PACELC | core | [md](src/m13_distributed/L152_CAPAndPACELC.md) | [java](src/m13_distributed/L152_CAPAndPACELC.java) |
+| ✅ 153 | Consistency Models | advanced | [md](src/m13_distributed/L153_ConsistencyModels.md) | [java](src/m13_distributed/L153_ConsistencyModels.java) |
+| ✅ 154 | Quorums | advanced | [md](src/m13_distributed/L154_Quorums.md) | [java](src/m13_distributed/L154_Quorums.java) |
+| ✅ 155 | Leader Election and Raft | advanced | [md](src/m13_distributed/L155_LeaderElectionAndRaft.md) | [java](src/m13_distributed/L155_LeaderElectionAndRaft.java) |
+| ✅ 156 | Clocks and Ordering | advanced | [md](src/m13_distributed/L156_ClocksAndOrdering.md) | [java](src/m13_distributed/L156_ClocksAndOrdering.java) |
+| ✅ 157 | Consistent Hashing | core | [md](src/m13_distributed/L157_ConsistentHashing.md) | [java](src/m13_distributed/L157_ConsistentHashing.java) |
+| ✅ 158 | Unique Id Generation | core | [md](src/m13_distributed/L158_UniqueIdGeneration.md) | [java](src/m13_distributed/L158_UniqueIdGeneration.java) |
+| ✅ 159 | Bloom Filters and Sketches | advanced | [md](src/m13_distributed/L159_BloomFiltersAndSketches.md) | [java](src/m13_distributed/L159_BloomFiltersAndSketches.java) |
+| ✅ 160 | Circuit Breakers and Bulkheads | core | [md](src/m13_distributed/L160_CircuitBreakersAndBulkheads.md) | [java](src/m13_distributed/L160_CircuitBreakersAndBulkheads.java) |
+| ✅ 161 | Service Discovery and API Gateways | core | [md](src/m13_distributed/L161_ServiceDiscoveryAndAPIGateways.md) | [java](src/m13_distributed/L161_ServiceDiscoveryAndAPIGateways.java) |
+| ✅ 162 | Monolith or Microservices | core | [md](src/m13_distributed/L162_MonolithOrMicroservices.md) | [java](src/m13_distributed/L162_MonolithOrMicroservices.java) |
+| ✅ 163 | Two-Phase Commit and Why to Avoid It | advanced | [md](src/m13_distributed/L163_TwoPhaseCommitAndWhyToAvoidIt.md) | [java](src/m13_distributed/L163_TwoPhaseCommitAndWhyToAvoidIt.java) |
 
 ## Testing, DevOps and Observability
 
