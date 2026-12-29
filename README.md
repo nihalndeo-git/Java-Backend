@@ -22,7 +22,7 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 4. Answer the interview questions before reading the answers. Do the exercises.
 5. Next day, reread only the cheat-sheet.
 
-## Progress: 175 / 228 written
+## Progress: 183 / 228 written
 
 ## Java Core for Backend
 
@@ -272,14 +272,14 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 
 | # | Lesson | Level | Notes | Code |
 |---|---|---|---|---|
-| 175 | Python for Java Developers | basic |  |  |
-| 176 | Data Structures and Comprehensions | basic |  |  |
-| 177 | Functions, Decorators and Generators | core |  |  |
-| 178 | Classes, Dataclasses and Typing | basic |  |  |
-| 179 | asyncio | core |  |  |
-| 180 | NumPy and Vectorised Thinking | core |  |  |
-| 181 | pandas | core |  |  |
-| 182 | FastAPI and Pydantic | core |  |  |
+| ✅ 175 | Python for Java Developers | basic | [md](src/m16_python/L175_PythonForJavaDevelopers.md) | [py](src/m16_python/L175_PythonForJavaDevelopers.py) |
+| ✅ 176 | Data Structures and Comprehensions | basic | [md](src/m16_python/L176_DataStructuresAndComprehensions.md) | [py](src/m16_python/L176_DataStructuresAndComprehensions.py) |
+| ✅ 177 | Functions, Decorators and Generators | core | [md](src/m16_python/L177_FunctionsDecoratorsAndGenerators.md) | [py](src/m16_python/L177_FunctionsDecoratorsAndGenerators.py) |
+| ✅ 178 | Classes, Dataclasses and Typing | basic | [md](src/m16_python/L178_ClassesDataclassesAndTyping.md) | [py](src/m16_python/L178_ClassesDataclassesAndTyping.py) |
+| ✅ 179 | asyncio | core | [md](src/m16_python/L179_Asyncio.md) | [py](src/m16_python/L179_Asyncio.py) |
+| ✅ 180 | NumPy and Vectorised Thinking | core | [md](src/m16_python/L180_NumPyAndVectorisedThinking.md) | [py](src/m16_python/L180_NumPyAndVectorisedThinking.py) |
+| ✅ 181 | pandas | core | [md](src/m16_python/L181_Pandas.md) | [py](src/m16_python/L181_Pandas.py) |
+| ✅ 182 | FastAPI and Pydantic | core | [md](src/m16_python/L182_FastAPIAndPydantic.md) | [py](src/m16_python/L182_FastAPIAndPydantic.py) |
 
 ## Machine Learning Foundations
 
