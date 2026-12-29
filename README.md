@@ -22,7 +22,7 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 4. Answer the interview questions before reading the answers. Do the exercises.
 5. Next day, reread only the cheat-sheet.
 
-## Progress: 212 / 228 written
+## Progress: 228 / 228 written
 
 ## Java Core for Backend
 
@@ -330,24 +330,24 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 
 | # | Lesson | Level | Notes | Code |
 |---|---|---|---|---|
-| 213 | Vector Search | core |  |  |
-| 214 | Approximate Nearest Neighbours: HNSW and IVF | advanced |  |  |
-| 215 | Chunking | core |  |  |
-| 216 | Retrieval Augmented Generation End to End | core |  |  |
-| 217 | Hybrid Search and Reranking | advanced |  |  |
-| 218 | Evaluating Retrieval | core |  |  |
-| 219 | The Agent Loop | core |  |  |
-| 220 | Designing Tools for Agents | core |  |  |
-| 221 | Model Context Protocol | core |  |  |
-| 222 | Memory and Multi-Agent Patterns | advanced |  |  |
+| ✅ 213 | Vector Search | core | [md](src/m20_rag_agents/L213_VectorSearch.md) | [py](src/m20_rag_agents/L213_VectorSearch.py) |
+| ✅ 214 | Approximate Nearest Neighbours: HNSW and IVF | advanced | [md](src/m20_rag_agents/L214_ApproximateNearestNeighboursHNSWAndIVF.md) | [py](src/m20_rag_agents/L214_ApproximateNearestNeighboursHNSWAndIVF.py) |
+| ✅ 215 | Chunking | core | [md](src/m20_rag_agents/L215_Chunking.md) | [py](src/m20_rag_agents/L215_Chunking.py) |
+| ✅ 216 | Retrieval Augmented Generation End to End | core | [md](src/m20_rag_agents/L216_RetrievalAugmentedGenerationEndToEnd.md) | [py](src/m20_rag_agents/L216_RetrievalAugmentedGenerationEndToEnd.py) |
+| ✅ 217 | Hybrid Search and Reranking | advanced | [md](src/m20_rag_agents/L217_HybridSearchAndReranking.md) | [py](src/m20_rag_agents/L217_HybridSearchAndReranking.py) |
+| ✅ 218 | Evaluating Retrieval | core | [md](src/m20_rag_agents/L218_EvaluatingRetrieval.md) | [py](src/m20_rag_agents/L218_EvaluatingRetrieval.py) |
+| ✅ 219 | The Agent Loop | core | [md](src/m20_rag_agents/L219_TheAgentLoop.md) | [py](src/m20_rag_agents/L219_TheAgentLoop.py) |
+| ✅ 220 | Designing Tools for Agents | core | [md](src/m20_rag_agents/L220_DesigningToolsForAgents.md) | [py](src/m20_rag_agents/L220_DesigningToolsForAgents.py) |
+| ✅ 221 | Model Context Protocol | core | [md](src/m20_rag_agents/L221_ModelContextProtocol.md) | [py](src/m20_rag_agents/L221_ModelContextProtocol.py) |
+| ✅ 222 | Memory and Multi-Agent Patterns | advanced | [md](src/m20_rag_agents/L222_MemoryAndMultiAgentPatterns.md) | [py](src/m20_rag_agents/L222_MemoryAndMultiAgentPatterns.py) |
 
 ## Evals and AI in Production
 
 | # | Lesson | Level | Notes | Code |
 |---|---|---|---|---|
-| 223 | Evals: Measuring LLM Systems | core |  |  |
-| 224 | LLM as a Judge | advanced |  |  |
-| 225 | Guardrails | core |  |  |
-| 226 | Monitoring AI Systems | core |  |  |
-| 227 | Serving AI Behind a Java Backend | core |  |  |
-| 228 | AI System Design: A Support Assistant | advanced |  |  |
+| ✅ 223 | Evals: Measuring LLM Systems | core | [md](src/m21_ai_production/L223_EvalsMeasuringLLMSystems.md) | [py](src/m21_ai_production/L223_EvalsMeasuringLLMSystems.py) |
+| ✅ 224 | LLM as a Judge | advanced | [md](src/m21_ai_production/L224_LLMAsAJudge.md) | [py](src/m21_ai_production/L224_LLMAsAJudge.py) |
+| ✅ 225 | Guardrails | core | [md](src/m21_ai_production/L225_Guardrails.md) | [py](src/m21_ai_production/L225_Guardrails.py) |
+| ✅ 226 | Monitoring AI Systems | core | [md](src/m21_ai_production/L226_MonitoringAISystems.md) | [py](src/m21_ai_production/L226_MonitoringAISystems.py) |
+| ✅ 227 | Serving AI Behind a Java Backend | core | [md](src/m21_ai_production/L227_ServingAIBehindAJavaBackend.md) | [py](src/m21_ai_production/L227_ServingAIBehindAJavaBackend.py) |
+| ✅ 228 | AI System Design: A Support Assistant | advanced | [md](src/m21_ai_production/L228_AISystemDesignASupportAssistant.md) | [py](src/m21_ai_production/L228_AISystemDesignASupportAssistant.py) |
