@@ -22,7 +22,7 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 4. Answer the interview questions before reading the answers. Do the exercises.
 5. Next day, reread only the cheat-sheet.
 
-## Progress: 119 / 228 written
+## Progress: 132 / 228 written
 
 ## Java Core for Backend
 
@@ -191,19 +191,19 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 
 | # | Lesson | Level | Notes | Code |
 |---|---|---|---|---|
-| 119 | REST Resource Design | core |  |  |
-| 120 | Versioning and Compatibility | core |  |  |
-| 121 | Idempotency | core |  |  |
-| 122 | Errors and Problem Details | core |  |  |
-| 123 | gRPC and GraphQL | core |  |  |
-| 124 | OpenAPI and Contract First | core |  |  |
-| 125 | Password Storage | core |  |  |
-| 126 | Authentication with Sessions and JWT | core |  |  |
-| 127 | OAuth 2.0 and OpenID Connect | advanced |  |  |
-| 128 | Authorisation: RBAC, ABAC and IDOR | core |  |  |
-| 129 | SQL Injection and Input Handling | core |  |  |
-| 130 | XSS, CSRF and CORS | core |  |  |
-| 131 | Secrets and Encryption | core |  |  |
+| ✅ 119 | REST Resource Design | core | [md](src/m10_api_security/L119_RESTResourceDesign.md) | [java](src/m10_api_security/L119_RESTResourceDesign.java) |
+| ✅ 120 | Versioning and Compatibility | core | [md](src/m10_api_security/L120_VersioningAndCompatibility.md) | [java](src/m10_api_security/L120_VersioningAndCompatibility.java) |
+| ✅ 121 | Idempotency | core | [md](src/m10_api_security/L121_Idempotency.md) | [java](src/m10_api_security/L121_Idempotency.java) |
+| ✅ 122 | Errors and Problem Details | core | [md](src/m10_api_security/L122_ErrorsAndProblemDetails.md) | [java](src/m10_api_security/L122_ErrorsAndProblemDetails.java) |
+| ✅ 123 | gRPC and GraphQL | core | [md](src/m10_api_security/L123_GRPCAndGraphQL.md) | [java](src/m10_api_security/L123_GRPCAndGraphQL.java) |
+| ✅ 124 | OpenAPI and Contract First | core | [md](src/m10_api_security/L124_OpenAPIAndContractFirst.md) | [java](src/m10_api_security/L124_OpenAPIAndContractFirst.java) |
+| ✅ 125 | Password Storage | core | [md](src/m10_api_security/L125_PasswordStorage.md) | [java](src/m10_api_security/L125_PasswordStorage.java) |
+| ✅ 126 | Authentication with Sessions and JWT | core | [md](src/m10_api_security/L126_AuthenticationWithSessionsAndJWT.md) | [java](src/m10_api_security/L126_AuthenticationWithSessionsAndJWT.java) |
+| ✅ 127 | OAuth 2.0 and OpenID Connect | advanced | [md](src/m10_api_security/L127_OAuth20AndOpenIDConnect.md) | [java](src/m10_api_security/L127_OAuth20AndOpenIDConnect.java) |
+| ✅ 128 | Authorisation: RBAC, ABAC and IDOR | core | [md](src/m10_api_security/L128_AuthorisationRBACABACAndIDOR.md) | [java](src/m10_api_security/L128_AuthorisationRBACABACAndIDOR.java) |
+| ✅ 129 | SQL Injection and Input Handling | core | [md](src/m10_api_security/L129_SQLInjectionAndInputHandling.md) | [py](src/m10_api_security/L129_SQLInjectionAndInputHandling.py) |
+| ✅ 130 | XSS, CSRF and CORS | core | [md](src/m10_api_security/L130_XSSCSRFAndCORS.md) | [java](src/m10_api_security/L130_XSSCSRFAndCORS.java) |
+| ✅ 131 | Secrets and Encryption | core | [md](src/m10_api_security/L131_SecretsAndEncryption.md) | [java](src/m10_api_security/L131_SecretsAndEncryption.java) |
 
 ## Caching and Redis
 
