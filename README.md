@@ -22,7 +22,7 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 4. Answer the interview questions before reading the answers. Do the exercises.
 5. Next day, reread only the cheat-sheet.
 
-## Progress: 141 / 228 written
+## Progress: 151 / 228 written
 
 ## Java Core for Backend
 
@@ -223,16 +223,16 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 
 | # | Lesson | Level | Notes | Code |
 |---|---|---|---|---|
-| 141 | Queues and Publish-Subscribe | core |  |  |
-| 142 | Delivery Guarantees | core |  |  |
-| 143 | Kafka: Topics, Partitions and Consumer Groups | core |  |  |
-| 144 | Kafka: Ordering, Offsets and Rebalancing | advanced |  |  |
-| 145 | RabbitMQ and Choosing a Broker | core |  |  |
-| 146 | Retries, Backoff and Dead Letter Queues | core |  |  |
-| 147 | Idempotent Consumers | core |  |  |
-| 148 | The Transactional Outbox | advanced |  |  |
-| 149 | Sagas | advanced |  |  |
-| 150 | Event Sourcing and CQRS | advanced |  |  |
+| ✅ 141 | Queues and Publish-Subscribe | core | [md](src/m12_messaging/L141_QueuesAndPublishSubscribe.md) | [java](src/m12_messaging/L141_QueuesAndPublishSubscribe.java) |
+| ✅ 142 | Delivery Guarantees | core | [md](src/m12_messaging/L142_DeliveryGuarantees.md) | [java](src/m12_messaging/L142_DeliveryGuarantees.java) |
+| ✅ 143 | Kafka: Topics, Partitions and Consumer Groups | core | [md](src/m12_messaging/L143_KafkaTopicsPartitionsAndConsumerGroups.md) | [java](src/m12_messaging/L143_KafkaTopicsPartitionsAndConsumerGroups.java) |
+| ✅ 144 | Kafka: Ordering, Offsets and Rebalancing | advanced | [md](src/m12_messaging/L144_KafkaOrderingOffsetsAndRebalancing.md) | [java](src/m12_messaging/L144_KafkaOrderingOffsetsAndRebalancing.java) |
+| ✅ 145 | RabbitMQ and Choosing a Broker | core | [md](src/m12_messaging/L145_RabbitMQAndChoosingABroker.md) | [java](src/m12_messaging/L145_RabbitMQAndChoosingABroker.java) |
+| ✅ 146 | Retries, Backoff and Dead Letter Queues | core | [md](src/m12_messaging/L146_RetriesBackoffAndDeadLetterQueues.md) | [java](src/m12_messaging/L146_RetriesBackoffAndDeadLetterQueues.java) |
+| ✅ 147 | Idempotent Consumers | core | [md](src/m12_messaging/L147_IdempotentConsumers.md) | [java](src/m12_messaging/L147_IdempotentConsumers.java) |
+| ✅ 148 | The Transactional Outbox | advanced | [md](src/m12_messaging/L148_TheTransactionalOutbox.md) | [java](src/m12_messaging/L148_TheTransactionalOutbox.java) |
+| ✅ 149 | Sagas | advanced | [md](src/m12_messaging/L149_Sagas.md) | [java](src/m12_messaging/L149_Sagas.java) |
+| ✅ 150 | Event Sourcing and CQRS | advanced | [md](src/m12_messaging/L150_EventSourcingAndCQRS.md) | [java](src/m12_messaging/L150_EventSourcingAndCQRS.java) |
 
 ## Distributed Systems
 
