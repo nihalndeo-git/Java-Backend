@@ -22,7 +22,7 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 4. Answer the interview questions before reading the answers. Do the exercises.
 5. Next day, reread only the cheat-sheet.
 
-## Progress: 194 / 228 written
+## Progress: 203 / 228 written
 
 ## Java Core for Backend
 
@@ -302,15 +302,15 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 | # | Lesson | Level | Notes | Code |
 |---|---|---|---|---|
 | ✅ 194 | Next-Word Prediction, Temperature and Sampling | basic | [md](src/m18_llm/L194_NextWordPredictionTemperatureAndSampling.md) | [py](src/m18_llm/L194_NextWordPredictionTemperatureAndSampling.py) |
-| 195 | Tokens and Tokenisers | basic |  |  |
-| 196 | From N-grams to Neural Language Models | core |  |  |
-| 197 | Attention | advanced |  |  |
-| 198 | The Transformer Block | advanced |  |  |
-| 199 | Positions and Context Windows | core |  |  |
-| 200 | How Models Are Trained: Pretraining to Preference Tuning | core |  |  |
-| 201 | Fine-Tuning and LoRA | advanced |  |  |
-| 202 | Inference: KV Cache, Batching and Quantisation | advanced |  |  |
-| 203 | Hallucination and Its Limits | core |  |  |
+| ✅ 195 | Tokens and Tokenisers | basic | [md](src/m18_llm/L195_TokensAndTokenisers.md) | [py](src/m18_llm/L195_TokensAndTokenisers.py) |
+| ✅ 196 | From N-grams to Neural Language Models | core | [md](src/m18_llm/L196_FromNGramsToNeuralLanguageModels.md) | [py](src/m18_llm/L196_FromNGramsToNeuralLanguageModels.py) |
+| ✅ 197 | Attention | advanced | [md](src/m18_llm/L197_Attention.md) | [py](src/m18_llm/L197_Attention.py) |
+| ✅ 198 | The Transformer Block | advanced | [md](src/m18_llm/L198_TheTransformerBlock.md) | [py](src/m18_llm/L198_TheTransformerBlock.py) |
+| ✅ 199 | Positions and Context Windows | core | [md](src/m18_llm/L199_PositionsAndContextWindows.md) | [py](src/m18_llm/L199_PositionsAndContextWindows.py) |
+| ✅ 200 | How Models Are Trained: Pretraining to Preference Tuning | core | [md](src/m18_llm/L200_HowModelsAreTrainedPretrainingToPreferenceTuning.md) | [py](src/m18_llm/L200_HowModelsAreTrainedPretrainingToPreferenceTuning.py) |
+| ✅ 201 | Fine-Tuning and LoRA | advanced | [md](src/m18_llm/L201_FineTuningAndLoRA.md) | [py](src/m18_llm/L201_FineTuningAndLoRA.py) |
+| ✅ 202 | Inference: KV Cache, Batching and Quantisation | advanced | [md](src/m18_llm/L202_InferenceKVCacheBatchingAndQuantisation.md) | [py](src/m18_llm/L202_InferenceKVCacheBatchingAndQuantisation.py) |
+| ✅ 203 | Hallucination and Its Limits | core | [md](src/m18_llm/L203_HallucinationAndItsLimits.md) | [py](src/m18_llm/L203_HallucinationAndItsLimits.py) |
 
 ## Building With LLMs
 
