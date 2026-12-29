@@ -22,7 +22,7 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 4. Answer the interview questions before reading the answers. Do the exercises.
 5. Next day, reread only the cheat-sheet.
 
-## Progress: 183 / 228 written
+## Progress: 194 / 228 written
 
 ## Java Core for Backend
 
@@ -285,17 +285,17 @@ Python lessons need Python 3.8+. Java lessons use Java 21: your own JDK if it is
 
 | # | Lesson | Level | Notes | Code |
 |---|---|---|---|---|
-| 183 | What Learning From Data Means | basic |  |  |
-| 184 | Vectors, Matrices and Dot Products | basic |  |  |
-| 185 | Probability You Actually Need | core |  |  |
-| 186 | Linear Regression and Gradient Descent | core |  |  |
-| 187 | Logistic Regression and Classification | core |  |  |
-| 188 | Train, Validation, Test and Overfitting | core |  |  |
-| 189 | Precision, Recall and Other Metrics | core |  |  |
-| 190 | Decision Trees and Ensembles | core |  |  |
-| 191 | A Neural Network From Scratch | advanced |  |  |
-| 192 | Backpropagation | advanced |  |  |
-| 193 | Embeddings | core |  |  |
+| ✅ 183 | What Learning From Data Means | basic | [md](src/m17_ml/L183_WhatLearningFromDataMeans.md) | [py](src/m17_ml/L183_WhatLearningFromDataMeans.py) |
+| ✅ 184 | Vectors, Matrices and Dot Products | basic | [md](src/m17_ml/L184_VectorsMatricesAndDotProducts.md) | [py](src/m17_ml/L184_VectorsMatricesAndDotProducts.py) |
+| ✅ 185 | Probability You Actually Need | core | [md](src/m17_ml/L185_ProbabilityYouActuallyNeed.md) | [py](src/m17_ml/L185_ProbabilityYouActuallyNeed.py) |
+| ✅ 186 | Linear Regression and Gradient Descent | core | [md](src/m17_ml/L186_LinearRegressionAndGradientDescent.md) | [py](src/m17_ml/L186_LinearRegressionAndGradientDescent.py) |
+| ✅ 187 | Logistic Regression and Classification | core | [md](src/m17_ml/L187_LogisticRegressionAndClassification.md) | [py](src/m17_ml/L187_LogisticRegressionAndClassification.py) |
+| ✅ 188 | Train, Validation, Test and Overfitting | core | [md](src/m17_ml/L188_TrainValidationTestAndOverfitting.md) | [py](src/m17_ml/L188_TrainValidationTestAndOverfitting.py) |
+| ✅ 189 | Precision, Recall and Other Metrics | core | [md](src/m17_ml/L189_PrecisionRecallAndOtherMetrics.md) | [py](src/m17_ml/L189_PrecisionRecallAndOtherMetrics.py) |
+| ✅ 190 | Decision Trees and Ensembles | core | [md](src/m17_ml/L190_DecisionTreesAndEnsembles.md) | [py](src/m17_ml/L190_DecisionTreesAndEnsembles.py) |
+| ✅ 191 | A Neural Network From Scratch | advanced | [md](src/m17_ml/L191_ANeuralNetworkFromScratch.md) | [py](src/m17_ml/L191_ANeuralNetworkFromScratch.py) |
+| ✅ 192 | Backpropagation | advanced | [md](src/m17_ml/L192_Backpropagation.md) | [py](src/m17_ml/L192_Backpropagation.py) |
+| ✅ 193 | Embeddings | core | [md](src/m17_ml/L193_Embeddings.md) | [py](src/m17_ml/L193_Embeddings.py) |
 
 ## How LLMs Work
 
